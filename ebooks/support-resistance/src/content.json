@@ -1,0 +1,394 @@
+{
+  "meta": {
+    "title": "Support & Resistance",
+    "subtitle": "Panduan praktis membaca lantai dan plafon harga — dari nol sampai bisa dipakai di jurnal trading",
+    "brand": "LE JURNAL TRADING",
+    "edition": "Edisi Pertama · 2026",
+    "author": "Tim Edukasi LE JURNAL TRADING"
+  },
+  "chapters": [
+    {
+      "id": "01",
+      "title": "Sebelum Ada Garis, Ada Harga",
+      "deck": "Sebelum bisa menggambar level, Anda perlu tahu apa yang sebenarnya sedang terjadi di chart.",
+      "minutes": 7,
+      "blocks": [
+        { "type": "p", "text": "Bayangkan Anda berada di pasar tradisional. Ada orang yang menjual, ada yang membeli. Kalau banyak yang ingin membeli, harga naik. Kalau banyak yang ingin jual, harga turun. Harga tidak pernah bergerak sendiri — selalu ada dua pihak di belakangnya." },
+        { "type": "p", "text": "Chart hanyalah catatan dari tawar-menawar itu, baris demi baris. Setiap **lilin** (candlestick) menceritakan satu periode: 1 menit, 1 jam, atau 1 hari, tergantung timeframe yang Anda pilih." },
+        { "type": "h3", "text": "Membaca satu lilin" },
+        { "type": "p", "text": "Badan lilin menunjukkan rentang harga di mana sebagian besar kesepakatan terjadi. Sumbu di atas dan di bawah badan menunjukkan harga yang sempat disentuh, lalu ditolak. Sebuah sumbu bawah yang panjang berarti: harga pernah turun jauh, tapi pembeli langsung menyambutnya dan menaikkan harga lagi." },
+        { "type": "p", "text": "Ini penting. Nanti, saat kita menggambar support, yang kita cari justru kumpulan sumbu bawah seperti ini — bukan garis yang kita duga-duga." },
+        { "type": "h3", "text": "Timeframe itu sudut pandang" },
+        { "type": "p", "text": "Harga EUR/USD di 1.0800 di chart 5 menit dan di chart harian adalah harga yang sama. Yang berbeda adalah seberapa banyak cerita yang Anda lihat. Chart harian memperlihatkan keputusan yang bertahan berbulan-bulan; chart 5 menit memperlihatkan perebutan dalam beberapa jam. Keduanya benar, tapi tidak sama beratnya." },
+        { "type": "note", "label": "CATATAN", "text": "Contoh chart dalam buku ini memakai data ilustrasi yang dibuat khusus supaya polanya mudah dilihat. Angkanya bukan harga pasar sekarang, dan bukan rekomendasi instrumen apa pun." },
+        { "type": "p", "text": "Sekarang kita siap masuk ke pertanyaan yang lebih sederhana: kenapa harga kadang berhenti di tempat yang sama?" }
+      ],
+      "takeaways": [
+        "Harga naik-turun karena pembeli dan penjual berebut, bukan karena angka bergerak sendiri.",
+        "Badan lilin = kesepakatan mayoritas; sumbu = harga yang disentuh lalu ditolak.",
+        "Timeframe yang berbeda memberi sudut pandang berbeda atas harga yang sama."
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Lantai dan Plafon Itu Apa?",
+      "deck": "Definisi paling sederhana yang akan Anda pakai sepanjang buku ini.",
+      "minutes": 6,
+      "figure": { "file": "01-lantai-plafon.png", "caption": "Gambar 2.1 — Harga bergerak di antara dua area: lantai di bawah, plafon di atas.", "after": 1 },
+      "blocks": [
+        { "type": "p", "text": "Ketika harga turun, berhenti di suatu area, lalu naik lagi, area itu disebut **support**. Anggap saja lantai. Ketika harga naik, berhenti, lalu turun lagi, area itu disebut **resistance**. Anggap saja plafon." },
+        { "type": "p", "text": "Istilahnya sederhana, tapi ada satu hal yang sering membingungkan pemula: support dan resistance tidak selalu berada di angka yang sama persis. Harga bisa berhenti di 1.0800, lain kali di 1.0806, lain kali lagi di 1.0798. Ketiganya adalah lantai yang sama." },
+        { "type": "h3", "text": "Kenapa Anda perlu peduli" },
+        { "type": "p", "text": "Support dan resistance memberi Anda tiga hal yang biasanya hilang pada trader pemula: **tempat masuk**, **tempat keluar**, dan **tempat mengakui salah**. Tanpa level, Anda menebak. Dengan level, Anda punya rencana." },
+        { "type": "p", "text": "Perhatikan pula posisinya. Support selalu berada **di bawah** harga saat Anda melihatnya, resistance **di atas**. Kalau harga sudah naik melewati resistan, level itu berubah peran — kita akan membahasnya di bab 6." },
+        { "type": "warning", "label": "JANGAN", "text": "Support bukan jaminan harga akan memantul. Support hanya tempat di mana pembeli **pernah** menang. Kalau mereka kalah, harga tembus — dan itu juga informasi." },
+        { "type": "p", "text": "Satu lagi yang sering terlewat: makin lama waktu yang dilalui suatu level, makin banyak trader yang melihatnya. Level di chart mingguan biasanya lebih berbobot daripada level yang hanya muncul di chart 5 menit." }
+      ],
+      "takeaways": [
+        "Support = area di bawah harga tempat penurunan pernah berhenti.",
+        "Resistance = area di atas harga tempat kenaikan pernah berhenti.",
+        "Keduanya bukan titik presisi, melainkan area tempat keputusan diambil."
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Kenapa Harga Ingat Tempat Itu?",
+      "deck": "Level ini bukan sihir. Ia lahir dari kebiasaan orang.",
+      "minutes": 8,
+      "figure": { "file": "02-jejak-keputusan.png", "caption": "Gambar 3.1 — Empat kali harga turun ke 1.0815 dan empat kali pembeli masuk.", "after": 3 },
+      "blocks": [
+        { "type": "p", "text": "Bayangkan Anda membeli EUR/USD di 1.0815. Harga naik ke 1.0900. Anda senang. Beberapa hari kemudian harga turun lagi ke 1.0815. Apa yang Anda lakukan? Kebanyakan orang berkata: kalau kembali ke 1.0815, saya beli lagi." },
+        { "type": "p", "text": "Ada juga orang yang dulu ragu dan tidak jadi membeli di 1.0815. Mereka menyesal. Sekarang mereka memasang order di harga itu. Ada pula trader yang posisinya rugi dan ingin keluar tanpa rugi — mereka juga menunggu harga kembali ke angka yang sama." },
+        { "type": "p", "text": "Semua keinginan itu berkumpul di satu area. Kumpulan itulah yang kita lihat sebagai support. Bukan karena angkanya keramat, tapi karena banyak orang mengambil keputusan yang sama di angka itu." },
+        { "type": "h3", "text": "Tiga sumber memori harga" },
+        { "type": "list", "items": [
+          "**Trader yang sudah untung** ingin menambah posisi di harga yang dulu menguntungkan.",
+          "**Trader yang ketinggalan** ingin masuk di harga yang dulu mereka lewatkan.",
+          "**Trader yang terperangkap** ingin keluar dengan rugi kecil, atau tanpa rugi sama sekali."
+        ] },
+        { "type": "quote", "text": "Support adalah jejak keputusan orang banyak yang masih diingat pasar." },
+        { "type": "p", "text": "Makin sering harga kembali ke area itu dan ditolak, makin banyak orang yang percaya. Keyakinan mereka menghasilkan order mereka sendiri — dan dengan begitu level itu menguat. Itulah sebabnya support sering disebut *self-fulfilling*: ia bekerja karena banyak orang percaya ia bekerja." },
+        { "type": "note", "label": "TAPI INGAT", "text": "Kepercayaan bisa habis. Setelah berulang kali dipakai, antrean pembeli di lantai itu bisa tersedot. Itu sebabnya level bisa tembus. Kita bahas di bab 5." }
+      ],
+      "takeaways": [
+        "Level lahir dari order banyak orang di harga yang sama, bukan dari angka keramat.",
+        "Tiga kelompok pembeli: yang untung, yang ketinggalan, dan yang ingin break-even.",
+        "Makin banyak reaksi, makin kuat keyakinan — sampai suatu hari kehabisan."
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Zona, Bukan Garis",
+      "deck": "Satu garis presisi hampir selalu membuat Anda salah lebih dulu.",
+      "minutes": 9,
+      "figure": { "file": "03-zona-vs-garis.png", "caption": "Gambar 4.1 — Garis tunggal terlalu presisi; zona menampung semua sumbu yang bereaksi.", "after": 3 },
+      "blocks": [
+        { "type": "p", "text": "Pemula suka menggambar garis tepat di satu harga, misalnya 1.0810. Lalu harga turun ke 1.0806 dan ia berkata: support sudah tembus. Padahal harga cuma turun empat pip lebih dalam dari biasanya, lalu naik lagi. Ia keluar tepat sebelum harga naik." },
+        { "type": "p", "text": "Masalahnya bukan strateginya. Masalahnya adalah ia memperlakukan pasar seperti mesin yang berhenti tepat di satu titik. Padahal pasar adalah sekumpulan manusia dengan order yang tersebar di sekitar harga itu." },
+        { "type": "h3", "text": "Cara menggambar zona" },
+        { "type": "steps", "items": [
+          "Lihat dulu chart harian atau 4 jam. Zoom out sebelum menggambar apa pun.",
+          "Cari tempat di mana harga berhenti turun atau berhenti naik, minimal dua kali.",
+          "Ambil semua sumbu dari reaksi itu, lalu buat kotak yang mencakup semuanya.",
+          "Beri nama: support kalau di bawah harga, resistance kalau di atas harga."
+        ] },
+        { "type": "p", "text": "Lebar zona tergantung instrumen. Pada EUR/USD, zona 15–25 pip sudah masuk akal. Pada emas, bisa sampai ratusan poin. Jangan memaksakan angka tetap — lihat seberapa jauh harga biasanya bergerak dalam satu lilin." },
+        { "type": "warning", "label": "CATATAN", "text": "Garis tunggal hanya cocok kalau reaksinya benar-benar rapat, misalnya berhenti di 1.1000, 1.1001, 1.0999. Itu jarang terjadi. Kalau ragu, pakai zona." },
+        { "type": "p", "text": "Ada manfaat praktis dari zona: Anda tidak akan terburu-buru menyimpulkan tembus. Sumbu yang menusuk ke dalam zona masih dianggap **uji** (*test*). Yang disebut **break** adalah lilin **ditutup** di luar zona — bukan sekadar menyentuhnya." }
+      ],
+      "takeaways": [
+        "Gambar zona dari kumpulan sumbu, bukan dari satu angka.",
+        "Sumbu yang masuk zona = uji; penutupan di luar zona = tembusan.",
+        "Lebar zona mengikuti volatilitas instrumen, bukan angka mati."
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Level Kuat, Level Lemah",
+      "deck": "Tidak semua lantai sama kuatnya. Ini cara menilainya.",
+      "minutes": 8,
+      "figure": { "file": "04-kuat-vs-lemah.png", "caption": "Gambar 5.1 — Lima rejection di 1.0820 melawan satu sentuhan lemah di 1.0880.", "after": 2 },
+      "blocks": [
+        { "type": "p", "text": "Perhatikan chart di bawah. Di 1.0820 harga berhenti lima kali, dan hampir setiap kali ada sumbu bawah yang panjang — tanda pembeli masuk dengan agresif. Di 1.0880 harga hanya berhenti sekali, lalu lewat begitu saja. Mana yang lebih Anda percaya?" },
+        { "type": "p", "text": "Jawabannya jelas. Tapi di chart nyata, tidak selalu semudah itu. Karena itu kita perlu kriteria." },
+        { "type": "list", "items": [
+          "**Jumlah sentuhan** — dua kali membuat kandidat, tiga kali atau lebih menguatkan.",
+          "**Kualitas reaksi** — sumbu panjang dan lilin penolak lebih berarti daripada jeda kecil.",
+          "**Jarak antar sentuhan** — tiga reaksi dalam seminggu lebih lemah daripada tiga reaksi dalam tiga bulan.",
+          "**Timeframe** — level yang terlihat di chart harian lebih berbobot daripada yang hanya ada di chart 15 menit.",
+          "**Volume atau aktivitas** — area dengan banyak transaksi cenderung lebih diingat pasar."
+        ] },
+        { "type": "h3", "text": "Jebakan jumlah sentuhan" },
+        { "type": "p", "text": "Indikator otomatis sering menampilkan angka sentuhan. Angka 9 bisa berarti harga sembilan kali ditolak — atau bisa juga berarti harga sekali ditolak, lalu tembus, lalu bolak-balik di sekitar level itu. Keduanya tampil sebagai 9." },
+        { "type": "p", "text": "Jadi bedakan dua hal: **rejection**, ketika harga masuk zona lalu ditutup kembali ke sisi semula; dan **close-through**, ketika harga ditutup di luar zona. Yang pertama menambah kepercayaan. Yang kedua menggerusnya." },
+        { "type": "note", "label": "PETUNJUK", "text": "Satu penolakan tajam dari chart harian sering lebih berarti daripada lima kali jeda kecil di chart 5 menit. Kualitas mengalahkan kuantitas." },
+        { "type": "table", "headers": ["Ciri", "Level kuat", "Level lemah"], "rows": [
+          ["Sentuhan", "3 atau lebih, terpisah waktu", "1–2, berdekatan"],
+          ["Reaksi", "Sumbu panjang, lilin penolak jelas", "Badan kecil, ragu-ragu"],
+          ["Timeframe", "Terlihat di harian/mingguan", "Hanya di timeframe kecil"],
+          ["Sesudah tembus", "Cepat jadi level baru", "Ditinggalkan begitu saja"]
+        ] }
+      ],
+      "takeaways": [
+        "Nilai level dari jumlah sentuhan, kualitas reaksi, jarak waktu, dan timeframe.",
+        "Rejection menguatkan level; close-through melemahkannya.",
+        "Tiga sentuhan yang tersebar lebih baik daripada tiga sentuhan dalam satu hari."
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Saat Lantai Jadi Plafon",
+      "deck": "Level yang tembus tidak hilang. Ia berubah peran.",
+      "minutes": 7,
+      "figure": { "file": "05-role-reversal.png", "caption": "Gambar 6.1 — Resistance lama jadi support; support lama jadi resistance setelah ditembus.", "after": 3 },
+      "blocks": [
+        { "type": "p", "text": "Ini salah satu ide paling berguna dalam analisis harga, dan juga yang paling sering terlewat pemula." },
+        { "type": "p", "text": "Misalnya ada resistance di 1.0940. Harga menembusnya dan naik ke 1.1000. Beberapa hari kemudian harga turun lagi ke 1.0940. Sekarang apa yang terjadi?" },
+        { "type": "p", "text": "Trader yang membeli di 1.0940 dan sempat melihat posisinya rugi ingin keluar saat harga kembali ke modal mereka. Trader yang dulu menjual di 1.0940 dan melihat harga naik ingin menjual lagi di situ. Tekanan jual berkumpul. Resistance lama menjadi **support** baru." },
+        { "type": "h3", "text": "Aturan sederhananya" },
+        { "type": "list", "items": [
+          "Support yang ditembus cenderung menjadi resistance saat harga kembali naik.",
+          "Resistance yang ditembus cenderung menjadi support saat harga kembali turun."
+        ] },
+        { "type": "p", "text": "Orang menyebutnya *role reversal*, *flip*, atau pembalikan peran. Namanya berbeda-beda, idenya sama: level itu menyimpan memori, dan memori itu berubah arah setelah harga lewat." },
+        { "type": "warning", "label": "KATA KUNCINYA", "text": "**Cenderung**. Ini bukan hukum. Kalau harga kembali ke level lama dan langsung menembus lagi tanpa reaksi, berarti level itu sudah tidak relevan. Jangan memaksanya tetap menjadi support." },
+        { "type": "p", "text": "Manfaat praktisnya: setelah breakout, Anda tidak perlu panik mencari level baru. Level lama adalah tempat pertama yang harus Anda awasi. Di situ biasanya terjadi *retest* — harga menyentuh level yang baru saja ia tembus sebelum melanjutkan perjalanan." }
+      ],
+      "takeaways": [
+        "Support tembus → resistance; resistance tembus → support.",
+        "Level lama tetap relevan setelah ditembus, hanya perannya yang berubah.",
+        "Kalau tidak ada reaksi sama sekali, level itu sudah habis gunanya."
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Cara Pertama: Memantul (Bounce)",
+      "deck": "Strategi paling ramah pemula: menunggu pembeli membuktikan diri.",
+      "minutes": 9,
+      "figure": { "file": "06-bounce.png", "caption": "Gambar 7.1 — Entry setelah lilin hijau ditutup dari zona support; stop di luar zona.", "after": 3 },
+      "blocks": [
+        { "type": "p", "text": "Di bab sebelumnya kita sudah tahu di mana lantainya. Sekarang pertanyaannya: kapan masuk?" },
+        { "type": "p", "text": "Cara paling sabar adalah **bounce**. Artinya, Anda tidak membeli karena harga terasa sudah turun cukup jauh. Anda membeli setelah harga **menyentuh** support dan **lilin ditutup naik** dari zona itu." },
+        { "type": "h3", "text": "Rencana satu trade" },
+        { "type": "steps", "items": [
+          "Tunggu harga masuk ke zona support.",
+          "Tunggu satu lilin hijau yang ditutup di atas batas atas zona.",
+          "Entry dekat penutupan lilin itu, bukan saat harga masih jatuh.",
+          "Pasang stop sedikit di bawah zona — bukan tepat di garis.",
+          "Target pertama: resistance terdekat berikutnya."
+        ] },
+        { "type": "p", "text": "Perhatikan posisi stop di chart. Stop tidak diletakkan di tengah zona karena harga sering menyedot stop trader sebelum naik. Stop diletakkan di luar zona supaya uji wajar tidak langsung mengeluarkan Anda." },
+        { "type": "p", "text": "Sebelum masuk, hitung dulu. Kalau stop 25 pip dan target 75 pip, Anda mempertaruhkan 1 untuk berpotensi 3. Itu disebut **risk-to-reward**. Bukan jaminan menang, tapi kalau Anda terus mencari trade seperti ini, beberapa kali salah masih bisa ditutup oleh satu kali benar." },
+        { "type": "quote", "text": "Masuk karena ada bukti, bukan karena harga terasa murah." },
+        { "type": "warning", "label": "JANGAN", "text": "Membeli setiap kali harga menyentuh support. Kalau support sudah diuji berkali-kali dan pantulannya makin kecil, itu tanda lantai mulai lelah — bukan tanda untuk menambah posisi." }
+      ],
+      "takeaways": [
+        "Bounce = masuk setelah penutupan lilin, bukan saat harga masih jatuh.",
+        "Stop diletakkan di luar zona, bukan di tengahnya.",
+        "Ukur risk-to-reward sebelum masuk, bukan setelahnya."
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Cara Kedua: Menembus (Breakout)",
+      "deck": "Masuk saat harga keluar dari kotak, bukan saat masih di dalamnya.",
+      "minutes": 8,
+      "figure": { "file": "07-breakout.png", "caption": "Gambar 8.1 — Penutupan di atas resistance; stop dikembalikan ke dalam zona.", "after": 3 },
+      "blocks": [
+        { "type": "p", "text": "Ada kalanya harga tidak memantul. Ia menembus resistance dan terus naik. Ini disebut **breakout**." },
+        { "type": "p", "text": "Godaan pemula: membeli di resistance karena bentar lagi tembus. Itu bukan breakout, itu spekulasi. Breakout baru terjadi setelah lilin **ditutup** di atas zona." },
+        { "type": "h3", "text": "Yang perlu Anda lihat" },
+        { "type": "list", "items": [
+          "Penutupan lilin berada di luar zona, bukan hanya sumbunya.",
+          "Lilin penembus punya badan yang jelas, bukan doji kecil.",
+          "Kalau bisa, ada gerak lanjutan setelahnya — bukan langsung balik lagi."
+        ] },
+        { "type": "p", "text": "Setelah masuk, stop diletakkan kembali ke dalam zona yang baru saja ditembus. Logikanya sederhana: kalau harga kembali masuk ke zona itu, penembusan tadi gagal. Anda keluar dengan rugi kecil." },
+        { "type": "warning", "label": "FAKEOUT", "text": "Breakout palsu itu nyata. Harga bisa menembus, menggoda Anda masuk, lalu berbalik. Itu sebabnya stop wajib ada — bukan opsional, bukan nanti dipasang." },
+        { "type": "note", "label": "CATATAN", "text": "Strategi ini lebih agresif daripada bounce. Tidak apa-apa kalau Anda memilih bounce dulu sampai nyaman membaca chart. Tidak ada keharusan untuk langsung mencoba semuanya." },
+        { "type": "p", "text": "Satu kebiasaan yang membantu: setelah breakout, jangan langsung mencari peluang berikutnya. Biarkan harga bergerak. Sering kali entry terbaik justru muncul saat ia kembali ke level yang baru saja ditembus — itulah retest, bab berikutnya." }
+      ],
+      "takeaways": [
+        "Breakout baru sah setelah penutupan lilin di luar zona.",
+        "Stop dikembalikan ke dalam zona yang ditembus.",
+        "Breakout palsu umum terjadi — stop bukan pilihan tambahan."
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Cara Ketiga: Kembali Menguji (Retest)",
+      "deck": "Tempat yang paling sering memberi entry rapi setelah breakout.",
+      "minutes": 7,
+      "figure": { "file": "08-retest.png", "caption": "Gambar 9.1 — Old resistance yang sudah tembus kembali disentuh, lalu berfungsi sebagai support.", "after": 3 },
+      "blocks": [
+        { "type": "p", "text": "Setelah harga menembus resistance, ia sering kembali ke level lama. Ini bukan kebetulan. Saat harga naik, trader yang tidak sempat masuk menunggu harga turun dulu. Saat harga kembali, mereka membeli." },
+        { "type": "p", "text": "Bersama trader lama yang sekarang menjadikan level itu support, munculah reaksi. Dua kelompok dengan alasan berbeda, di tempat yang sama." },
+        { "type": "h3", "text": "Rangkaiannya" },
+        { "type": "steps", "items": [
+          "Level ditembus dengan penutupan yang jelas.",
+          "Harga naik beberapa lilin.",
+          "Harga turun lagi ke level lama.",
+          "Muncul penolakan: sumbu bawah, lalu lilin hijau.",
+          "Entry di sini, stop di bawah level."
+        ] },
+        { "type": "p", "text": "Retest terasa lebih tenang daripada mengejar breakout. Anda sudah tahu levelnya, sudah tahu arahnya, dan tinggal menunggu harga datang ke tempat yang Anda inginkan." },
+        { "type": "warning", "label": "JANGAN", "text": "Kalau harga kembali ke level lama lalu tembus ke bawah tanpa reaksi, itu bukan retest — itu kegagalan breakout. Jangan membeli karena level itu dulu pernah jadi resistance." },
+        { "type": "p", "text": "Di sini mulai terlihat bahwa support-resistance bukan sekadar garis. Ia adalah cerita tentang siapa yang menang pada setiap pertemuan harga dengan level itu." }
+      ],
+      "takeaways": [
+        "Retest = harga kembali ke level yang baru saja ditembus, lalu bereaksi.",
+        "Entry lebih rapi karena arah sudah jelas sebelum Anda masuk.",
+        "Tanpa reaksi, itu bukan retest melainkan kegagalan breakout."
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Support yang Bergerak: Trendline",
+      "deck": "Tidak semua lantai mendatar. Ada yang naik bersama tren.",
+      "minutes": 8,
+      "figure": { "file": "09-trendline.png", "caption": "Gambar 10.1 — Higher low membentuk trendline yang menjadi support dinamis.", "after": 3 },
+      "blocks": [
+        { "type": "p", "text": "Selama ini kita menggambar garis horizontal. Tapi dalam tren yang jelas, harga sering membuat **higher low** — titik terendah yang makin tinggi. Hubungkan titik-titik itu, dan Anda mendapat **trendline** yang berfungsi sebagai support yang bergerak." },
+        { "type": "p", "text": "Di tren turun, kebalikannya: **lower high**, garis miring ke bawah yang menjadi resistance." },
+        { "type": "h3", "text": "Syarat trendline yang valid" },
+        { "type": "list", "items": [
+          "Minimal dua titik untuk menggambar, tiga titik untuk mengonfirmasi.",
+          "Garis menyentuh sumbu, bukan memotong badan lilin.",
+          "Makin sering dihormati, makin berarti garis itu.",
+          "Kalau ditembus dengan penutupan yang jelas, tren bisa berubah."
+        ] },
+        { "type": "p", "text": "Trendline berguna karena memberi entry lebih awal dalam tren. Alih-alih menunggu harga turun ke support horizontal yang jauh, Anda masuk dekat garis miring yang naik bersama harga." },
+        { "type": "note", "label": "BEDAKAN", "text": "Garis horizontal berasal dari harga lama. Garis miring berasal dari ritme tren. Keduanya adalah support — mana yang dipakai tergantung apakah harga sedang sideways atau sedang tren." },
+        { "type": "p", "text": "Jangan memaksa trendline agar cocok dengan chart. Kalau Anda harus menggeser titiknya beberapa kali supaya garisnya 'kena', kemungkinan besar garis itu tidak ada artinya." }
+      ],
+      "takeaways": [
+        "Higher low → trendline support; lower high → trendline resistance.",
+        "Dua titik menggambar, tiga titik mengonfirmasi.",
+        "Trendline yang dipaksakan tidak lebih berguna daripada garis acak."
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Ketika Beberapa Alasan Bertemu",
+      "deck": "Dua alasan di satu tempat lebih kuat daripada satu alasan di dua tempat.",
+      "minutes": 8,
+      "figure": { "file": "10-confluence.png", "caption": "Gambar 11.1 — Angka bulat 1.1000, old high, dan fibo 50% bertemu di satu area.", "after": 3 },
+      "blocks": [
+        { "type": "p", "text": "Bayangkan harga mendekati 1.1000. Di angka itu ada tiga hal sekaligus: angka bulat yang banyak dipasang order, level resistance lama, dan garis Fibonacci 50%. Tiga alasan independen menunjuk ke tempat yang sama. Inilah yang disebut **confluence**." },
+        { "type": "h3", "text": "Tiga sumber yang sering dipakai" },
+        { "type": "list", "items": [
+          "**Angka bulat / psychological level** — 1.1000, 100.00, 2000. Orang menyukai angka rapi, sehingga order ikut menumpuk di sana.",
+          "**Moving average** — misalnya MA200 di chart harian. Saat tren naik, MA sering menjadi support; saat tren turun, menjadi resistance.",
+          "**Fibonacci retracement** — 38.2%, 50%, 61.8% dari sebuah ayunan harga. Bukan sihir, tapi cukup banyak trader melihatnya sampai order mereka terkumpul."
+        ] },
+        { "type": "p", "text": "Confluence bukan jaminan. Ia hanya menaikkan kemungkinan bahwa akan ada reaksi di area itu. Tetap tunggu lilin konfirmasi. Tetap pasang stop." },
+        { "type": "warning", "label": "JANGAN", "text": "Mengumpulkan terlalu banyak alasan sampai chart penuh garis. Dua atau tiga alasan yang jelas jauh lebih baik daripada sepuluh alasan yang dipaksakan." },
+        { "type": "p", "text": "Cara paling sederhana memakai confluence: gambar dulu level horizontal dari harga lama. Setelah itu, lihat apakah ada alasan lain yang kebetulan berada di area yang sama. Kalau ada, catat. Kalau tidak, level itu tetap bisa dipakai — cuma tidak lebih istimewa." }
+      ],
+      "takeaways": [
+        "Confluence = beberapa alasan independen yang bertemu di satu area.",
+        "Angka bulat, moving average, dan Fibonacci adalah sumber yang umum.",
+        "Tetap butuh konfirmasi dan stop, walaupun konfluensinya terlihat kuat."
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Kesilapan Pemula dan Cara Berlatih",
+      "deck": "Kebiasaan kecil yang diam-diam membuat level jadi tidak berguna.",
+      "minutes": 10,
+      "figure": { "file": "11-spaghetti.png", "caption": "Gambar 12.1 — Terlalu banyak garis: kalau semuanya level, tidak ada yang benar-benar level.", "after": 1 },
+      "blocks": [
+        { "type": "p", "text": "Hampir semua trader pemula melalui fase yang sama: chart penuh garis. Beberapa horisontal, beberapa miring, warna-warni. Terlihat serius, tapi justru membuat keputusan makin lambat." },
+        { "type": "list", "items": [
+          "**Terlalu banyak garis.** Kalau semuanya level, tidak ada yang benar-benar level.",
+          "**Terlalu presisi.** Menggambar di satu angka, lalu mengira tembus hanya karena wick lewat.",
+          "**Hanya melihat chart kecil.** Level 5 menit tidak seberat level harian.",
+          "**Membeli support tanpa bukti.** Menyentuh support bukan sinyal masuk.",
+          "**Stop di tengah zona.** Harga sering menyedotnya dulu sebelum bereaksi.",
+          "**Mengejar breakout.** Masuk setelah lilin sudah terlalu panjang.",
+          "**Tanpa target.** Tidak tahu mau keluar di mana, akhirnya panik.",
+          "**Menggeser level.** Mengubah level setelah harga bergerak supaya terlihat benar."
+        ] },
+        { "type": "h3", "text": "Cara berlatih yang benar" },
+        { "type": "steps", "items": [
+          "Pilih satu instrumen dan satu timeframe. Jangan berpindah-pindah.",
+          "Tandai maksimal tiga level sebelum harga bergerak.",
+          "Ambil screenshot chart pada kondisi awal.",
+          "Catat di jurnal: level apa, rencana apa, dan kenapa.",
+          "Lihat hasilnya. Tulis apakah level bekerja atau tidak.",
+          "Ulangi sampai 50 kali sebelum menambah strategi baru."
+        ] },
+        { "type": "p", "text": "Kunci kemajuan bukan menemukan rumus yang lebih rumit, melainkan konsistensi mencatat. Trader yang rapi catatannya biasanya lebih cepat berkembang daripada trader yang pintar tapi tidak menyimpan jejak." },
+        { "type": "note", "label": "HUBUNGKAN", "text": "Di LE JURNAL TRADING tersedia empat kategori screenshot: sebelum trade, konfirmasi entry, saat trade, dan hasil. Pakai semua empat untuk membangun kebiasaan di atas." }
+      ],
+      "takeaways": [
+        "Tiga level yang jelas lebih berguna daripada dua belas level yang penuh.",
+        "Jangan menggeser level setelah harga bergerak.",
+        "Latihan yang terukur: satu instrumen, tiga level, 50 kali pengulangan."
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Dari Buku ke Jurnal Trading",
+      "deck": "Cara memakai e-book ini di dalam LE JURNAL TRADING.",
+      "minutes": 6,
+      "blocks": [
+        { "type": "p", "text": "Materi ini sengaja dipotong per bab supaya bisa dibaca satu bab per hari. Cara paling efektif memakainya bukan dibaca sekali habis, melainkan dipraktikkan sedikit demi sedikit." },
+        { "type": "h3", "text": "Alur yang disarankan" },
+        { "type": "steps", "items": [
+          "Buka menu **E-BOOK** di sidebar aplikasi, atau halaman **Edukasi**.",
+          "Baca satu bab. Tandai satu ide yang bisa Anda pakai hari ini.",
+          "Buka chart Anda dan gambar satu level saja sesuai bab itu.",
+          "Ambil screenshot, lalu simpan lewat **TradingView → Manual Journal**.",
+          "Isi kolom **Analysis** dengan kalimat sederhana, misalnya: support 1.0810, entry setelah lilin hijau, stop 1.0790.",
+          "Tutup trade, isi hasilnya, lalu evaluasi apakah levelnya bekerja."
+        ] },
+        { "type": "h3", "text": "Kenapa pencatatan penting" },
+        { "type": "p", "text": "AI Coach di LE JURNAL TRADING hanya menganalisis catatan transaksi Anda sendiri. Ia tidak membaca materi edukasi, tidak melihat chart Anda, dan tidak memberi sinyal. Kalau catatan Anda kosong, tidak ada yang bisa dianalisis." },
+        { "type": "p", "text": "Dengan demikian, support-resistance yang Anda tulis dengan rapi menjadi bahan bakar analisis itu. Level yang Anda gambar hari ini, keputusan yang Anda ambil, dan hasilnya — semuanya masuk ke jurnal, lalu bisa dievaluasi bersama." },
+        { "type": "warning", "label": "INGAT", "text": "Alert TradingView adalah sinyal, bukan transaksi. Level di chart juga bukan order broker. Yang membuka dan menutup posisi tetap Anda." },
+        { "type": "p", "text": "Versi PDF dari buku ini bisa diunduh dari halaman E-BOOK untuk dibaca offline atau dibagikan. Di dalamnya ada semua chart contoh dan daftar sumber yang dipakai." }
+      ],
+      "takeaways": [
+        "Satu bab per hari, satu level per chart — bukan sekali baca habis.",
+        "Catatan Anda adalah sumber data bagi AI Coach, bukan materi edukasi.",
+        "Sinyal dan level bukan transaksi; keputusan tetap di tangan Anda."
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Support", "meaning": "Area di bawah harga tempat penurunan pernah berhenti karena pembeli masuk." },
+    { "term": "Resistance", "meaning": "Area di atas harga tempat kenaikan pernah berhenti karena penjual masuk." },
+    { "term": "Zona", "meaning": "Rentang harga yang mencakup beberapa reaksi, bukan satu angka presisi." },
+    { "term": "Swing high / swing low", "meaning": "Titik tertinggi/terendah yang diapit lilin lain; bahan dasar menggambar level." },
+    { "term": "Wick / sumbu", "meaning": "Bagian lilin di luar badan; menunjukkan harga yang disentuh lalu ditolak." },
+    { "term": "Test / uji", "meaning": "Harga masuk ke zona lalu keluar lagi tanpa penutupan di luar zona." },
+    { "term": "Break / tembusan", "meaning": "Lilin ditutup di luar zona, bukan sekadar menyentuhnya." },
+    { "term": "Rejection", "meaning": "Harga masuk zona lalu ditutup kembali ke sisi semula — tanda level bertahan." },
+    { "term": "Role reversal / flip", "meaning": "Support yang tembus jadi resistance, atau sebaliknya." },
+    { "term": "Bounce", "meaning": "Entry mengikuti arah pantulan dari support atau resistance." },
+    { "term": "Breakout", "meaning": "Entry setelah harga ditutup di luar zona level." },
+    { "term": "Retest", "meaning": "Harga kembali ke level yang baru ditembus sebelum melanjutkan arah." },
+    { "term": "Trendline", "meaning": "Garis miring yang menghubungkan higher low atau lower high." },
+    { "term": "Confluence", "meaning": "Beberapa alasan berbeda yang menunjuk ke area harga yang sama." },
+    { "term": "Stop loss", "meaning": "Harga di mana posisi ditutup otomatis kalau rencana terbukti salah." },
+    { "term": "Risk-to-reward", "meaning": "Perbandingan antara jarak stop dengan jarak target." }
+  ],
+  "sources": [
+    { "name": "Investopedia — Support and Resistance Basics", "url": "https://www.investopedia.com/trading/support-and-resistance-basics", "note": "Definisi, psikologi pasar, round numbers, moving average, jumlah sentuhan, volume, dan reversal." },
+    { "name": "Investopedia — What Is Support?", "url": "https://www.investopedia.com/terms/s/support.asp", "note": "Support sebagai area permintaan yang menghentikan penurunan." },
+    { "name": "Investopedia — What Is Resistance?", "url": "https://www.investopedia.com/terms/r/resistance.asp", "note": "Resistance sebagai zona tekanan jual." },
+    { "name": "Fidelity — Support and Resistance", "url": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/support-and-resistance", "note": "Penjelasan psikologi pembeli yang menyesal dan role reversal." },
+    { "name": "IG Academy — Support and Resistance", "url": "https://www.ig.com/en/ig-academy/the-basics-of-technical-analysis/support-and-resistance", "note": "Analogi glass floor / glass ceiling dan konsep zona." },
+    { "name": "CME Group Education — Support and Resistance", "url": "https://www.cmegroup.com/education/courses/technical-analysis/support-and-resistance", "note": "Sumber level: previous highs/lows, moving averages, round numbers, dan trend lines." },
+    { "name": "BabyPips School of Pipsology — Support & Resistance Levels", "url": "https://www.babypips.com/learn/forex/support-and-resistance", "note": "Bounce, break, retest, psychological levels, dan cheat sheet pemula." },
+    { "name": "BabyPips Forexpedia — Support and Resistance Definition", "url": "https://www.babypips.com/forexpedia/support-resistance", "note": "Level sebagai area umum, bukan harga presisi." },
+    { "name": "BabyPips — Combining Fibs with Support and Resistance", "url": "https://www.babypips.com/learn/forex/combining-fibs-with-support-and-resistance", "note": "Confluence Fibonacci dengan level lama, contoh rencana trade." },
+    { "name": "CFI — Understanding Support and Resistance", "url": "https://cfi.trade/en/educational-articles/what-is-technical-analysis/understanding-support-and-resistance", "note": "Horizontal versus diagonal support/resistance dan zone logic." },
+    { "name": "Britannica Money — Support and Resistance in Stock Prices", "url": "https://www.britannica.com/money/what-are-support-resistance", "note": "Self-fulfilling expectation dan price floors/ceilings." },
+    { "name": "Capital.com — Support and Resistance Zones", "url": "https://capital.com/en-au/learn/technical-analysis/support-and-resistance-zones", "note": "Tiga sampai lima zone, multiple timeframes, dan stop di luar zona." },
+    { "name": "TradingView Lightweight Charts", "url": "https://github.com/tradingview/lightweight-charts", "note": "Library chart yang dipakai untuk semua gambar contoh dalam buku ini." },
+    { "name": "YouTube — Babypips School of Pipsology Video Series", "url": "https://www.youtube.com/playlist?list=PLjkJhj4gfHjSp_0--dkgnbRqV4km77LQs", "note": "Video pembelajaran visual untuk Grade 1 Support and Resistance." },
+    { "name": "John J. Murphy — Technical Analysis of the Financial Markets", "url": "https://www.amazon.com/Technical-Analysis-Financial-Markets-Comprehensive/dp/0137279991", "note": "Referensi klasik untuk konsep tren, garis, dan level dalam analisis teknikal." }
+  ]
+}

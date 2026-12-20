@@ -1,0 +1,28 @@
+{
+  "name": "le-jurnal-trading-workspace",
+  "version": "2.0.0",
+  "private": true,
+  "packageManager": "pnpm@9.15.4",
+  "description": "LE JURNAL TRADING — Trade Smart. Track Everything. Improve Consistently. Professional trading journal with MT4/MT5, TradingView and AI analytics.",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "test:watch": "turbo run test:watch",
+    "typecheck": "turbo run typecheck",
+    "lint": "turbo run lint",
+    "clean": "turbo run clean && rimraf node_modules",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md,css}\""
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.10",
+    "prettier": "^3.4.2",
+    "rimraf": "^6.0.1",
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

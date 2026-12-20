@@ -1,0 +1,3 @@
+# Real trading data must never be committed.
+received.jsonl
+*.log

@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "LE JURNAL TRADING",
+    "slug": "le-jurnal-trading",
+    "version": "1.0.0",
+    "description": "LE JURNAL TRADING — professional trading journal. Trade Smart. Track Everything. Improve Consistently.",
+    "orientation": "portrait",
+    "scheme": "lejurnal",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#090B0A"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.lejurnal.trading"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#090B0A"
+      },
+      "package": "com.lejurnal.trading",
+      "versionCode": 1
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": ["expo-router"]
+  }
+}

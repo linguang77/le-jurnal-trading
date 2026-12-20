@@ -1,0 +1,182 @@
+/* Hallmark · checked: 2026-12-15 · genre: modern-minimal (inferred) · shape: app screen · surface: absolute · posture: restrained · theme: DESIGN.md (locked) */
+/*
+ * floor: 0 FAIL · fixed: 9 (20, 26a, 26b, 48) · waive: 48 · ThreeUI iframe supplies its own palette inside a sandboxed frame
+ * built: the project · redesign: polish
+ */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   LE JURNAL TRADING — premium dark-navy design tokens
+   Trade Smart. Track Everything. Improve Consistently.
+   ========================================================================== */
+
+:root,
+html.dark {
+  color-scheme: dark;
+  /* Premium navy / cream / sky */
+  --background: 20 33 61;      /* #14213D deep navy */
+  --secondary: 27 43 75;       /* #1B2B4B */
+  --card: 33 52 88;            /* #213458 */
+  --surface: 40 62 101;        /* #283E65 */
+  --foreground: 244 237 224;   /* #F4EDE0 cream */
+  --muted: 168 182 203;        /* #A8B6CB */
+  --profit: 94 214 170;        /* #5ED6AA teal */
+  --loss: 248 113 113;         /* #FF7A7A */
+  --accent: 135 206 235;       /* #87CEEB sky blue — CTA */
+  --warning: 251 191 36;       /* #FBBF24 */
+  --border: 58 79 118;         /* #3A4F76 */
+  --font-body: 'Times New Roman', Times, serif;
+  --sheen: 255 255 255;
+  --shadow-base: 0 0 0;
+  --shadow-ink: 0 0 0;
+  --shadow-panel: 0 8px 24px var(--shadow-ink);
+  --shadow-tooltip: 0 16px 40px var(--shadow-ink);
+  --code-bg: 8 8 8;
+}
+
+html.light {
+  color-scheme: light;
+  --background: 248 250 249;
+  --secondary: 255 255 255;
+  --card: 255 255 255;
+  --surface: 244 247 245;
+  --foreground: 15 23 20;
+  --muted: 100 116 108;
+  --profit: 5 150 105;
+  --loss: 200 45 45;
+  --accent: 5 150 105;
+  --warning: 176 108 0;
+  --border: 226 232 228;
+}
+
+* {
+  border-color: rgb(var(--border));
+}
+
+:focus-visible {
+  outline: 2px solid rgb(var(--accent));
+  outline-offset: 2px;
+}
+:active { filter: brightness(0.96); }
+
+html,
+body {
+  min-height: 100%;
+  overflow-x: clip;
+}
+
+body {
+  background-color: rgb(var(--background));
+  color: rgb(var(--foreground));
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: 'tnum' 1;
+}
+
+/* Quiet radial gloss behind the app */
+.app-backdrop::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    linear-gradient(180deg, rgb(var(--sheen) / 0.035) 0%, transparent 22%),
+    radial-gradient(1100px 520px at 82% -14%, rgb(var(--accent) / 0.10), transparent 68%),
+    radial-gradient(800px 460px at 6% 110%, rgb(var(--accent) / 0.05), transparent 70%);
+}
+
+.panel {
+  position: relative;
+  @apply rounded-xl border border-border bg-card;
+  box-shadow: 0 1px 0 rgb(var(--sheen) / 0.03) inset, var(--shadow-panel);
+}
+.panel::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  background: linear-gradient(135deg, rgb(var(--sheen) / 0.045), transparent 45%);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+.panel:hover::after { opacity: 1; }
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgb(var(--border)); border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: rgb(var(--muted) / 0.45); }
+
+.recharts-cartesian-axis-tick-value { font-size: 10px; fill: rgb(var(--muted)); }
+.recharts-default-tooltip {
+  background: rgb(var(--card)) !important;
+  border: 1px solid rgb(var(--border)) !important;
+  border-radius: 10px !important;
+  font-size: 11px !important;
+  box-shadow: var(--shadow-tooltip) !important;
+}
+.recharts-tooltip-label { color: rgb(var(--foreground)) !important; }
+
+input[type='date'],
+input[type='time'] { color-scheme: dark; }
+html.light input[type='date'],
+html.light input[type='time'] { color-scheme: light; }
+
+@layer utilities {
+  .panel-flat { @apply rounded-xl border border-border bg-secondary/60; }
+  .eyebrow { @apply text-[10px] font-semibold uppercase tracking-[0.14em] text-muted; }
+  .num { font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+  .focus-ring { @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/60 focus-visible:ring-offset-2 focus-visible:ring-offset-background; }
+  .hairline { @apply border-border/70; }
+  .grid-fade {
+    background-image:
+      linear-gradient(rgb(var(--border) / 0.25) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(var(--border) / 0.25) 1px, transparent 1px);
+    background-size: 28px 28px;
+    mask-image: linear-gradient(to bottom, black, transparent 80%);
+  }
+}
+
+@keyframes jl-fade-up {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.jl-enter { animation: jl-fade-up 0.35s ease-out both; }
+
+@keyframes jl-pulse-dot {
+  0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgb(var(--accent) / 0.45); }
+  50% { opacity: 0.75; box-shadow: 0 0 0 5px rgb(var(--accent) / 0); }
+}
+.jl-live-dot { animation: jl-pulse-dot 2s ease-in-out infinite; }
+
+/* ThreeUI shader frame + TV-off exit */
+.shader-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid rgb(var(--border));
+  background: rgb(var(--code-bg));
+  box-shadow: var(--shadow-tooltip);
+}
+@keyframes jl-tv-off {
+  0% { transform: scaleY(1) scaleX(1); filter: brightness(1); opacity: 1; }
+  38% { transform: scaleY(0.02) scaleX(1.04); filter: brightness(3.5); opacity: 1; }
+  52% { transform: scaleY(0.006) scaleX(0.3); filter: brightness(6); opacity: 1; background: rgb(var(--sheen)); }
+  100% { transform: scaleY(0) scaleX(0); filter: brightness(8); opacity: 0; }
+}
+.jl-tv-off {
+  animation: jl-tv-off 780ms cubic-bezier(0.6, 0, 0.9, 0.4) forwards;
+  transform-origin: center center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jl-enter,
+  .jl-live-dot,
+  .jl-tv-off { animation: none !important; }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "LE JURNAL TRADING — Trade Smart. Track Everything. Improve Consistently.",
+  "short_name": "LE JURNAL",
+  "description": "Professional trading journal with MT4/MT5, TradingView, analytics and AI coaching.",
+  "start_url": "/overview",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#14213D",
+  "theme_color": "#14213D",
+  "orientation": "portrait-primary",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

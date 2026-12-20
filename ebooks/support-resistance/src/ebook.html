@@ -1,0 +1,481 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: Constantia, Georgia, 'Times New Roman', serif;
+    font-size: 10.6pt;
+    line-height: 1.62;
+    color: #30343b;
+    background: #ffffff;
+  }
+  .sheet { width: 210mm; height: 297mm; position: relative; overflow: hidden; }
+
+  .content { padding: 24mm 20mm 22mm; }
+  .toc { break-after: page; }
+  .toc h2, .back h2 {
+    font-size: 27pt; color: #14213d; font-weight: 400;
+    margin: 0 0 4mm; letter-spacing: -0.015em;
+  }
+  .toc .kicker, .back .kicker {
+    font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt;
+    letter-spacing: 0.26em; text-transform: uppercase; color: #c87046;
+    margin-bottom: 5mm; font-weight: 600;
+  }
+  .toc .intro { color: #5c626b; margin-bottom: 10mm; max-width: 140mm; }
+  .toc ol { list-style: none; margin: 0; padding: 0; counter-reset: toc; }
+  .toc li {
+    border-bottom: 0.2mm solid #e5e0d5; padding: 3.6mm 0;
+    display: flex; align-items: baseline; gap: 5mm;
+  }
+  .toc li .n {
+    font-family: 'Segoe UI', Arial, sans-serif; font-size: 9pt;
+    color: #c87046; letter-spacing: 0.08em; min-width: 12mm;
+  }
+  .toc li .t { font-size: 11.5pt; color: #14213d; flex: 1; }
+  .toc li .m {
+    font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt;
+    color: #8a8f97; letter-spacing: 0.04em;
+  }
+  .chapter { break-before: page; }
+  .chapter-head { margin-bottom: 8mm; }
+  .chapter-head .num {
+    font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.5pt;
+    font-weight: 700; letter-spacing: 0.26em; color: #c87046;
+    text-transform: uppercase;
+  }
+  .chapter-head h2 {
+    font-size: 25pt; line-height: 1.18; font-weight: 400;
+    color: #14213d; margin: 3mm 0 3mm; letter-spacing: -0.018em;
+  }
+  .chapter-head .deck {
+    font-style: italic; color: #6b7078; font-size: 11.5pt;
+    line-height: 1.5; margin: 0 0 4mm; max-width: 145mm;
+  }
+  .chapter-head .time {
+    font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt;
+    letter-spacing: 0.1em; color: #9a9ea5; text-transform: uppercase;
+  }
+  p { margin: 0 0 4.2mm; orphans: 3; widows: 3; }
+  h3 {
+    font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.5pt;
+    font-weight: 700; color: #14213d; margin: 7mm 0 3mm;
+    letter-spacing: 0.01em;
+  }
+  strong { font-weight: 700; color: #1b2b45; }
+  em { font-style: italic; }
+  .mono {
+    font-family: Consolas, 'Courier New', monospace; font-size: 9.6pt;
+    background: #f2efe9; padding: 0.3mm 1.2mm; color: #5a5148;
+  }
+  ul, ol.steps { margin: 0 0 5mm; padding-left: 6mm; }
+  li { margin-bottom: 2.2mm; padding-left: 1mm; }
+  ol.steps { counter-reset: step; list-style: none; padding-left: 0; }
+  ol.steps li {
+    position: relative; padding-left: 9mm; margin-bottom: 2.8mm; counter-increment: step;
+  }
+  ol.steps li::before {
+    content: counter(step);
+    position: absolute; left: 0; top: 0.2mm;
+    font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt;
+    font-weight: 700; color: #ffffff; background: #c87046;
+    width: 5.6mm; height: 5.6mm; border-radius: 50%;
+    text-align: center; line-height: 5.6mm;
+  }
+  blockquote {
+    margin: 6mm 0; padding: 3mm 0 3mm 6mm;
+    border-left: 1.2mm solid #c87046;
+    font-size: 13.5pt; font-style: italic; color: #14213d;
+    line-height: 1.45; break-inside: avoid;
+  }
+  .callout {
+    margin: 5mm 0; padding: 3.6mm 4.5mm;
+    background: #f7f4ed; border-left: 0.9mm solid #c87046;
+    break-inside: avoid;
+  }
+  .callout.warning { background: #fbf1ec; border-left-color: #b3543f; }
+  .callout-label {
+    font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.6pt;
+    font-weight: 700; letter-spacing: 0.2em; color: #a65532;
+    text-transform: uppercase; margin-bottom: 1.6mm;
+  }
+  .callout p { margin: 0; font-size: 10.2pt; line-height: 1.55; }
+  .figure { margin: 6mm 0 7mm; break-inside: avoid; }
+  .figure img {
+    width: 100%; display: block; border: 0.2mm solid #e5e0d5;
+  }
+  .figure figcaption {
+    margin-top: 2.4mm; font-size: 8.6pt; color: #5f646c;
+    line-height: 1.4; display: block;
+  }
+  .figure figcaption strong { font-weight: 600; color: #3c424a; }
+  .figure figcaption span {
+    display: block; text-align: right; margin-top: 1mm;
+    font-family: 'Segoe UI', Arial, sans-serif; font-size: 7pt;
+    color: #9a9ea5;
+  }
+  table {
+    width: 100%; border-collapse: collapse; margin: 5mm 0 6mm;
+    font-size: 9.4pt; break-inside: avoid;
+  }
+  th {
+    font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt;
+    text-transform: uppercase; letter-spacing: 0.09em;
+    text-align: left; color: #f4ede0; background: #14213d;
+    padding: 2.4mm 3mm; font-weight: 600;
+  }
+  td { padding: 2.4mm 3mm; border-bottom: 0.2mm solid #e5e0d5; vertical-align: top; }
+  tr:nth-child(even) td { background: #faf8f3; }
+  .takeaways {
+    margin-top: 8mm; padding: 4mm 5mm; background: #14213d;
+    break-inside: avoid;
+  }
+  .takeaways .label {
+    font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt;
+    font-weight: 700; letter-spacing: 0.22em; color: #c87046;
+    text-transform: uppercase; margin-bottom: 2.4mm;
+  }
+  .takeaways ul { margin: 0; padding-left: 5mm; }
+  .takeaways li { color: #e9e3d6; font-size: 9.8pt; margin-bottom: 1.6mm; }
+  .back { break-before: page; }
+  .back .entry {
+    border-bottom: 0.2mm solid #e5e0d5; padding: 2.6mm 0;
+    display: flex; gap: 4mm; font-size: 9.4pt;
+  }
+  .back .entry .term { min-width: 38mm; color: #14213d; font-weight: 700; }
+  .back .entry .meaning { color: #5f646c; flex: 1; }
+  .back .source { margin-bottom: 3.4mm; font-size: 9pt; }
+  .back .source a { color: #14213d; text-decoration: none; font-weight: 600; }
+  .back .source .url {
+    font-family: Consolas, monospace; font-size: 7.4pt; color: #a65532;
+    display: block; word-break: break-all; margin-top: 0.5mm;
+  }
+  .back .source .note { color: #6b7078; font-size: 8.6pt; margin-top: 0.8mm; }
+  .closing {
+    margin-top: 12mm; padding-top: 5mm; border-top: 0.3mm solid #14213d;
+    font-style: italic; color: #6b7078; font-size: 10pt;
+  }
+</style></head><body>
+  <div class="content">
+    <section class="toc">
+    <div class="kicker">Isi buku</div>
+    <h2>Daftar Isi</h2>
+    <p class="intro">Baca satu bab per hari. Setiap bab berdiri sendiri, jadi Anda bisa mulai dari mana saja — tapi kalau Anda baru pertama kali membuka chart, mulailah dari bab 1.</p>
+    <ol>
+    <li><span class="n">01</span><span class="t">Sebelum Ada Garis, Ada Harga</span><span class="m">7 MENIT</span></li>
+    <li><span class="n">02</span><span class="t">Lantai dan Plafon Itu Apa?</span><span class="m">6 MENIT</span></li>
+    <li><span class="n">03</span><span class="t">Kenapa Harga Ingat Tempat Itu?</span><span class="m">8 MENIT</span></li>
+    <li><span class="n">04</span><span class="t">Zona, Bukan Garis</span><span class="m">9 MENIT</span></li>
+    <li><span class="n">05</span><span class="t">Level Kuat, Level Lemah</span><span class="m">8 MENIT</span></li>
+    <li><span class="n">06</span><span class="t">Saat Lantai Jadi Plafon</span><span class="m">7 MENIT</span></li>
+    <li><span class="n">07</span><span class="t">Cara Pertama: Memantul (Bounce)</span><span class="m">9 MENIT</span></li>
+    <li><span class="n">08</span><span class="t">Cara Kedua: Menembus (Breakout)</span><span class="m">8 MENIT</span></li>
+    <li><span class="n">09</span><span class="t">Cara Ketiga: Kembali Menguji (Retest)</span><span class="m">7 MENIT</span></li>
+    <li><span class="n">10</span><span class="t">Support yang Bergerak: Trendline</span><span class="m">8 MENIT</span></li>
+    <li><span class="n">11</span><span class="t">Ketika Beberapa Alasan Bertemu</span><span class="m">8 MENIT</span></li>
+    <li><span class="n">12</span><span class="t">Kesilapan Pemula dan Cara Berlatih</span><span class="m">10 MENIT</span></li>
+    <li><span class="n">13</span><span class="t">Dari Buku ke Jurnal Trading</span><span class="m">6 MENIT</span></li></ol>
+    <div class="closing">Semua chart dalam buku ini memakai data ilustrasi yang dibuat khusus untuk contoh. Tidak ada angka yang diambil dari pasar live.</div>
+  </section>
+    <section class="chapter">
+    <div class="chapter-head">
+      <div class="num">Bab 01</div>
+      <h2>Sebelum Ada Garis, Ada Harga</h2>
+      <p class="deck">Sebelum bisa menggambar level, Anda perlu tahu apa yang sebenarnya sedang terjadi di chart.</p>
+      <div class="time">7 menit baca · Level pemula</div>
+    </div>
+    <p>Bayangkan Anda berada di pasar tradisional. Ada orang yang menjual, ada yang membeli. Kalau banyak yang ingin membeli, harga naik. Kalau banyak yang ingin jual, harga turun. Harga tidak pernah bergerak sendiri — selalu ada dua pihak di belakangnya.</p>
+<p>Chart hanyalah catatan dari tawar-menawar itu, baris demi baris. Setiap <strong>lilin</strong> (candlestick) menceritakan satu periode: 1 menit, 1 jam, atau 1 hari, tergantung timeframe yang Anda pilih.</p>
+<h3>Membaca satu lilin</h3>
+<p>Badan lilin menunjukkan rentang harga di mana sebagian besar kesepakatan terjadi. Sumbu di atas dan di bawah badan menunjukkan harga yang sempat disentuh, lalu ditolak. Sebuah sumbu bawah yang panjang berarti: harga pernah turun jauh, tapi pembeli langsung menyambutnya dan menaikkan harga lagi.</p>
+<p>Ini penting. Nanti, saat kita menggambar support, yang kita cari justru kumpulan sumbu bawah seperti ini — bukan garis yang kita duga-duga.</p>
+<h3>Timeframe itu sudut pandang</h3>
+<p>Harga EUR/USD di 1.0800 di chart 5 menit dan di chart harian adalah harga yang sama. Yang berbeda adalah seberapa banyak cerita yang Anda lihat. Chart harian memperlihatkan keputusan yang bertahan berbulan-bulan; chart 5 menit memperlihatkan perebutan dalam beberapa jam. Keduanya benar, tapi tidak sama beratnya.</p>
+<aside class="callout note"><div class="callout-label">CATATAN</div><p>Contoh chart dalam buku ini memakai data ilustrasi yang dibuat khusus supaya polanya mudah dilihat. Angkanya bukan harga pasar sekarang, dan bukan rekomendasi instrumen apa pun.</p></aside>
+<p>Sekarang kita siap masuk ke pertanyaan yang lebih sederhana: kenapa harga kadang berhenti di tempat yang sama?</p>
+    <div class="takeaways"><div class="label">Yang perlu diingat</div><ul><li>Harga naik-turun karena pembeli dan penjual berebut, bukan karena angka bergerak sendiri.</li><li>Badan lilin = kesepakatan mayoritas; sumbu = harga yang disentuh lalu ditolak.</li><li>Timeframe yang berbeda memberi sudut pandang berbeda atas harga yang sama.</li></ul></div>
+  </section>
+<section class="chapter">
+    <div class="chapter-head">
+      <div class="num">Bab 02</div>
+      <h2>Lantai dan Plafon Itu Apa?</h2>
+      <p class="deck">Definisi paling sederhana yang akan Anda pakai sepanjang buku ini.</p>
+      <div class="time">6 menit baca · Level pemula</div>
+    </div>
+    <p>Ketika harga turun, berhenti di suatu area, lalu naik lagi, area itu disebut <strong>support</strong>. Anggap saja lantai. Ketika harga naik, berhenti, lalu turun lagi, area itu disebut <strong>resistance</strong>. Anggap saja plafon.</p>
+<figure class="figure">
+      <img src="charts/01-lantai-plafon.png" alt="Contoh chart support dan resistance" />
+      <figcaption><strong>Gambar 2.1 — Harga bergerak di antara dua area: lantai di bawah, plafon di atas.</strong><span>Data ilustrasi · TradingView Lightweight Charts</span></figcaption>
+    </figure>
+<p>Istilahnya sederhana, tapi ada satu hal yang sering membingungkan pemula: support dan resistance tidak selalu berada di angka yang sama persis. Harga bisa berhenti di 1.0800, lain kali di 1.0806, lain kali lagi di 1.0798. Ketiganya adalah lantai yang sama.</p>
+<h3>Kenapa Anda perlu peduli</h3>
+<p>Support dan resistance memberi Anda tiga hal yang biasanya hilang pada trader pemula: <strong>tempat masuk</strong>, <strong>tempat keluar</strong>, dan <strong>tempat mengakui salah</strong>. Tanpa level, Anda menebak. Dengan level, Anda punya rencana.</p>
+<p>Perhatikan pula posisinya. Support selalu berada <strong>di bawah</strong> harga saat Anda melihatnya, resistance <strong>di atas</strong>. Kalau harga sudah naik melewati resistan, level itu berubah peran — kita akan membahasnya di bab 6.</p>
+<aside class="callout warning"><div class="callout-label">JANGAN</div><p>Support bukan jaminan harga akan memantul. Support hanya tempat di mana pembeli <strong>pernah</strong> menang. Kalau mereka kalah, harga tembus — dan itu juga informasi.</p></aside>
+<p>Satu lagi yang sering terlewat: makin lama waktu yang dilalui suatu level, makin banyak trader yang melihatnya. Level di chart mingguan biasanya lebih berbobot daripada level yang hanya muncul di chart 5 menit.</p>
+    <div class="takeaways"><div class="label">Yang perlu diingat</div><ul><li>Support = area di bawah harga tempat penurunan pernah berhenti.</li><li>Resistance = area di atas harga tempat kenaikan pernah berhenti.</li><li>Keduanya bukan titik presisi, melainkan area tempat keputusan diambil.</li></ul></div>
+  </section>
+<section class="chapter">
+    <div class="chapter-head">
+      <div class="num">Bab 03</div>
+      <h2>Kenapa Harga Ingat Tempat Itu?</h2>
+      <p class="deck">Level ini bukan sihir. Ia lahir dari kebiasaan orang.</p>
+      <div class="time">8 menit baca · Level pemula</div>
+    </div>
+    <p>Bayangkan Anda membeli EUR/USD di 1.0815. Harga naik ke 1.0900. Anda senang. Beberapa hari kemudian harga turun lagi ke 1.0815. Apa yang Anda lakukan? Kebanyakan orang berkata: kalau kembali ke 1.0815, saya beli lagi.</p>
+<p>Ada juga orang yang dulu ragu dan tidak jadi membeli di 1.0815. Mereka menyesal. Sekarang mereka memasang order di harga itu. Ada pula trader yang posisinya rugi dan ingin keluar tanpa rugi — mereka juga menunggu harga kembali ke angka yang sama.</p>
+<p>Semua keinginan itu berkumpul di satu area. Kumpulan itulah yang kita lihat sebagai support. Bukan karena angkanya keramat, tapi karena banyak orang mengambil keputusan yang sama di angka itu.</p>
+<figure class="figure">
+      <img src="charts/02-jejak-keputusan.png" alt="Contoh chart support dan resistance" />
+      <figcaption><strong>Gambar 3.1 — Empat kali harga turun ke 1.0815 dan empat kali pembeli masuk.</strong><span>Data ilustrasi · TradingView Lightweight Charts</span></figcaption>
+    </figure>
+<h3>Tiga sumber memori harga</h3>
+<ul><li><strong>Trader yang sudah untung</strong> ingin menambah posisi di harga yang dulu menguntungkan.</li><li><strong>Trader yang ketinggalan</strong> ingin masuk di harga yang dulu mereka lewatkan.</li><li><strong>Trader yang terperangkap</strong> ingin keluar dengan rugi kecil, atau tanpa rugi sama sekali.</li></ul>
+<blockquote>Support adalah jejak keputusan orang banyak yang masih diingat pasar.</blockquote>
+<p>Makin sering harga kembali ke area itu dan ditolak, makin banyak orang yang percaya. Keyakinan mereka menghasilkan order mereka sendiri — dan dengan begitu level itu menguat. Itulah sebabnya support sering disebut <em>self-fulfilling</em>: ia bekerja karena banyak orang percaya ia bekerja.</p>
+<aside class="callout note"><div class="callout-label">TAPI INGAT</div><p>Kepercayaan bisa habis. Setelah berulang kali dipakai, antrean pembeli di lantai itu bisa tersedot. Itu sebabnya level bisa tembus. Kita bahas di bab 5.</p></aside>
+    <div class="takeaways"><div class="label">Yang perlu diingat</div><ul><li>Level lahir dari order banyak orang di harga yang sama, bukan dari angka keramat.</li><li>Tiga kelompok pembeli: yang untung, yang ketinggalan, dan yang ingin break-even.</li><li>Makin banyak reaksi, makin kuat keyakinan — sampai suatu hari kehabisan.</li></ul></div>
+  </section>
+<section class="chapter">
+    <div class="chapter-head">
+      <div class="num">Bab 04</div>
+      <h2>Zona, Bukan Garis</h2>
+      <p class="deck">Satu garis presisi hampir selalu membuat Anda salah lebih dulu.</p>
+      <div class="time">9 menit baca · Level pemula</div>
+    </div>
+    <p>Pemula suka menggambar garis tepat di satu harga, misalnya 1.0810. Lalu harga turun ke 1.0806 dan ia berkata: support sudah tembus. Padahal harga cuma turun empat pip lebih dalam dari biasanya, lalu naik lagi. Ia keluar tepat sebelum harga naik.</p>
+<p>Masalahnya bukan strateginya. Masalahnya adalah ia memperlakukan pasar seperti mesin yang berhenti tepat di satu titik. Padahal pasar adalah sekumpulan manusia dengan order yang tersebar di sekitar harga itu.</p>
+<h3>Cara menggambar zona</h3>
+<figure class="figure">
+      <img src="charts/03-zona-vs-garis.png" alt="Contoh chart support dan resistance" />
+      <figcaption><strong>Gambar 4.1 — Garis tunggal terlalu presisi; zona menampung semua sumbu yang bereaksi.</strong><span>Data ilustrasi · TradingView Lightweight Charts</span></figcaption>
+    </figure>
+<ol class="steps"><li>Lihat dulu chart harian atau 4 jam. Zoom out sebelum menggambar apa pun.</li><li>Cari tempat di mana harga berhenti turun atau berhenti naik, minimal dua kali.</li><li>Ambil semua sumbu dari reaksi itu, lalu buat kotak yang mencakup semuanya.</li><li>Beri nama: support kalau di bawah harga, resistance kalau di atas harga.</li></ol>
+<p>Lebar zona tergantung instrumen. Pada EUR/USD, zona 15–25 pip sudah masuk akal. Pada emas, bisa sampai ratusan poin. Jangan memaksakan angka tetap — lihat seberapa jauh harga biasanya bergerak dalam satu lilin.</p>
+<aside class="callout warning"><div class="callout-label">CATATAN</div><p>Garis tunggal hanya cocok kalau reaksinya benar-benar rapat, misalnya berhenti di 1.1000, 1.1001, 1.0999. Itu jarang terjadi. Kalau ragu, pakai zona.</p></aside>
+<p>Ada manfaat praktis dari zona: Anda tidak akan terburu-buru menyimpulkan tembus. Sumbu yang menusuk ke dalam zona masih dianggap <strong>uji</strong> (<em>test</em>). Yang disebut <strong>break</strong> adalah lilin <strong>ditutup</strong> di luar zona — bukan sekadar menyentuhnya.</p>
+    <div class="takeaways"><div class="label">Yang perlu diingat</div><ul><li>Gambar zona dari kumpulan sumbu, bukan dari satu angka.</li><li>Sumbu yang masuk zona = uji; penutupan di luar zona = tembusan.</li><li>Lebar zona mengikuti volatilitas instrumen, bukan angka mati.</li></ul></div>
+  </section>
+<section class="chapter">
+    <div class="chapter-head">
+      <div class="num">Bab 05</div>
+      <h2>Level Kuat, Level Lemah</h2>
+      <p class="deck">Tidak semua lantai sama kuatnya. Ini cara menilainya.</p>
+      <div class="time">8 menit baca · Level pemula</div>
+    </div>
+    <p>Perhatikan chart di bawah. Di 1.0820 harga berhenti lima kali, dan hampir setiap kali ada sumbu bawah yang panjang — tanda pembeli masuk dengan agresif. Di 1.0880 harga hanya berhenti sekali, lalu lewat begitu saja. Mana yang lebih Anda percaya?</p>
+<p>Jawabannya jelas. Tapi di chart nyata, tidak selalu semudah itu. Karena itu kita perlu kriteria.</p>
+<figure class="figure">
+      <img src="charts/04-kuat-vs-lemah.png" alt="Contoh chart support dan resistance" />
+      <figcaption><strong>Gambar 5.1 — Lima rejection di 1.0820 melawan satu sentuhan lemah di 1.0880.</strong><span>Data ilustrasi · TradingView Lightweight Charts</span></figcaption>
+    </figure>
+<ul><li><strong>Jumlah sentuhan</strong> — dua kali membuat kandidat, tiga kali atau lebih menguatkan.</li><li><strong>Kualitas reaksi</strong> — sumbu panjang dan lilin penolak lebih berarti daripada jeda kecil.</li><li><strong>Jarak antar sentuhan</strong> — tiga reaksi dalam seminggu lebih lemah daripada tiga reaksi dalam tiga bulan.</li><li><strong>Timeframe</strong> — level yang terlihat di chart harian lebih berbobot daripada yang hanya ada di chart 15 menit.</li><li><strong>Volume atau aktivitas</strong> — area dengan banyak transaksi cenderung lebih diingat pasar.</li></ul>
+<h3>Jebakan jumlah sentuhan</h3>
+<p>Indikator otomatis sering menampilkan angka sentuhan. Angka 9 bisa berarti harga sembilan kali ditolak — atau bisa juga berarti harga sekali ditolak, lalu tembus, lalu bolak-balik di sekitar level itu. Keduanya tampil sebagai 9.</p>
+<p>Jadi bedakan dua hal: <strong>rejection</strong>, ketika harga masuk zona lalu ditutup kembali ke sisi semula; dan <strong>close-through</strong>, ketika harga ditutup di luar zona. Yang pertama menambah kepercayaan. Yang kedua menggerusnya.</p>
+<aside class="callout note"><div class="callout-label">PETUNJUK</div><p>Satu penolakan tajam dari chart harian sering lebih berarti daripada lima kali jeda kecil di chart 5 menit. Kualitas mengalahkan kuantitas.</p></aside>
+<table><thead><tr><th>Ciri</th><th>Level kuat</th><th>Level lemah</th></tr></thead><tbody><tr><td>Sentuhan</td><td>3 atau lebih, terpisah waktu</td><td>1–2, berdekatan</td></tr><tr><td>Reaksi</td><td>Sumbu panjang, lilin penolak jelas</td><td>Badan kecil, ragu-ragu</td></tr><tr><td>Timeframe</td><td>Terlihat di harian/mingguan</td><td>Hanya di timeframe kecil</td></tr><tr><td>Sesudah tembus</td><td>Cepat jadi level baru</td><td>Ditinggalkan begitu saja</td></tr></tbody></table>
+    <div class="takeaways"><div class="label">Yang perlu diingat</div><ul><li>Nilai level dari jumlah sentuhan, kualitas reaksi, jarak waktu, dan timeframe.</li><li>Rejection menguatkan level; close-through melemahkannya.</li><li>Tiga sentuhan yang tersebar lebih baik daripada tiga sentuhan dalam satu hari.</li></ul></div>
+  </section>
+<section class="chapter">
+    <div class="chapter-head">
+      <div class="num">Bab 06</div>
+      <h2>Saat Lantai Jadi Plafon</h2>
+      <p class="deck">Level yang tembus tidak hilang. Ia berubah peran.</p>
+      <div class="time">7 menit baca · Level pemula</div>
+    </div>
+    <p>Ini salah satu ide paling berguna dalam analisis harga, dan juga yang paling sering terlewat pemula.</p>
+<p>Misalnya ada resistance di 1.0940. Harga menembusnya dan naik ke 1.1000. Beberapa hari kemudian harga turun lagi ke 1.0940. Sekarang apa yang terjadi?</p>
+<p>Trader yang membeli di 1.0940 dan sempat melihat posisinya rugi ingin keluar saat harga kembali ke modal mereka. Trader yang dulu menjual di 1.0940 dan melihat harga naik ingin menjual lagi di situ. Tekanan jual berkumpul. Resistance lama menjadi <strong>support</strong> baru.</p>
+<figure class="figure">
+      <img src="charts/05-role-reversal.png" alt="Contoh chart support dan resistance" />
+      <figcaption><strong>Gambar 6.1 — Resistance lama jadi support; support lama jadi resistance setelah ditembus.</strong><span>Data ilustrasi · TradingView Lightweight Charts</span></figcaption>
+    </figure>
+<h3>Aturan sederhananya</h3>
+<ul><li>Support yang ditembus cenderung menjadi resistance saat harga kembali naik.</li><li>Resistance yang ditembus cenderung menjadi support saat harga kembali turun.</li></ul>
+<p>Orang menyebutnya <em>role reversal</em>, <em>flip</em>, atau pembalikan peran. Namanya berbeda-beda, idenya sama: level itu menyimpan memori, dan memori itu berubah arah setelah harga lewat.</p>
+<aside class="callout warning"><div class="callout-label">KATA KUNCINYA</div><p><strong>Cenderung</strong>. Ini bukan hukum. Kalau harga kembali ke level lama dan langsung menembus lagi tanpa reaksi, berarti level itu sudah tidak relevan. Jangan memaksanya tetap menjadi support.</p></aside>
+<p>Manfaat praktisnya: setelah breakout, Anda tidak perlu panik mencari level baru. Level lama adalah tempat pertama yang harus Anda awasi. Di situ biasanya terjadi <em>retest</em> — harga menyentuh level yang baru saja ia tembus sebelum melanjutkan perjalanan.</p>
+    <div class="takeaways"><div class="label">Yang perlu diingat</div><ul><li>Support tembus → resistance; resistance tembus → support.</li><li>Level lama tetap relevan setelah ditembus, hanya perannya yang berubah.</li><li>Kalau tidak ada reaksi sama sekali, level itu sudah habis gunanya.</li></ul></div>
+  </section>
+<section class="chapter">
+    <div class="chapter-head">
+      <div class="num">Bab 07</div>
+      <h2>Cara Pertama: Memantul (Bounce)</h2>
+      <p class="deck">Strategi paling ramah pemula: menunggu pembeli membuktikan diri.</p>
+      <div class="time">9 menit baca · Level pemula</div>
+    </div>
+    <p>Di bab sebelumnya kita sudah tahu di mana lantainya. Sekarang pertanyaannya: kapan masuk?</p>
+<p>Cara paling sabar adalah <strong>bounce</strong>. Artinya, Anda tidak membeli karena harga terasa sudah turun cukup jauh. Anda membeli setelah harga <strong>menyentuh</strong> support dan <strong>lilin ditutup naik</strong> dari zona itu.</p>
+<h3>Rencana satu trade</h3>
+<figure class="figure">
+      <img src="charts/06-bounce.png" alt="Contoh chart support dan resistance" />
+      <figcaption><strong>Gambar 7.1 — Entry setelah lilin hijau ditutup dari zona support; stop di luar zona.</strong><span>Data ilustrasi · TradingView Lightweight Charts</span></figcaption>
+    </figure>
+<ol class="steps"><li>Tunggu harga masuk ke zona support.</li><li>Tunggu satu lilin hijau yang ditutup di atas batas atas zona.</li><li>Entry dekat penutupan lilin itu, bukan saat harga masih jatuh.</li><li>Pasang stop sedikit di bawah zona — bukan tepat di garis.</li><li>Target pertama: resistance terdekat berikutnya.</li></ol>
+<p>Perhatikan posisi stop di chart. Stop tidak diletakkan di tengah zona karena harga sering menyedot stop trader sebelum naik. Stop diletakkan di luar zona supaya uji wajar tidak langsung mengeluarkan Anda.</p>
+<p>Sebelum masuk, hitung dulu. Kalau stop 25 pip dan target 75 pip, Anda mempertaruhkan 1 untuk berpotensi 3. Itu disebut <strong>risk-to-reward</strong>. Bukan jaminan menang, tapi kalau Anda terus mencari trade seperti ini, beberapa kali salah masih bisa ditutup oleh satu kali benar.</p>
+<blockquote>Masuk karena ada bukti, bukan karena harga terasa murah.</blockquote>
+<aside class="callout warning"><div class="callout-label">JANGAN</div><p>Membeli setiap kali harga menyentuh support. Kalau support sudah diuji berkali-kali dan pantulannya makin kecil, itu tanda lantai mulai lelah — bukan tanda untuk menambah posisi.</p></aside>
+    <div class="takeaways"><div class="label">Yang perlu diingat</div><ul><li>Bounce = masuk setelah penutupan lilin, bukan saat harga masih jatuh.</li><li>Stop diletakkan di luar zona, bukan di tengahnya.</li><li>Ukur risk-to-reward sebelum masuk, bukan setelahnya.</li></ul></div>
+  </section>
+<section class="chapter">
+    <div class="chapter-head">
+      <div class="num">Bab 08</div>
+      <h2>Cara Kedua: Menembus (Breakout)</h2>
+      <p class="deck">Masuk saat harga keluar dari kotak, bukan saat masih di dalamnya.</p>
+      <div class="time">8 menit baca · Level pemula</div>
+    </div>
+    <p>Ada kalanya harga tidak memantul. Ia menembus resistance dan terus naik. Ini disebut <strong>breakout</strong>.</p>
+<p>Godaan pemula: membeli di resistance karena bentar lagi tembus. Itu bukan breakout, itu spekulasi. Breakout baru terjadi setelah lilin <strong>ditutup</strong> di atas zona.</p>
+<h3>Yang perlu Anda lihat</h3>
+<figure class="figure">
+      <img src="charts/07-breakout.png" alt="Contoh chart support dan resistance" />
+      <figcaption><strong>Gambar 8.1 — Penutupan di atas resistance; stop dikembalikan ke dalam zona.</strong><span>Data ilustrasi · TradingView Lightweight Charts</span></figcaption>
+    </figure>
+<ul><li>Penutupan lilin berada di luar zona, bukan hanya sumbunya.</li><li>Lilin penembus punya badan yang jelas, bukan doji kecil.</li><li>Kalau bisa, ada gerak lanjutan setelahnya — bukan langsung balik lagi.</li></ul>
+<p>Setelah masuk, stop diletakkan kembali ke dalam zona yang baru saja ditembus. Logikanya sederhana: kalau harga kembali masuk ke zona itu, penembusan tadi gagal. Anda keluar dengan rugi kecil.</p>
+<aside class="callout warning"><div class="callout-label">FAKEOUT</div><p>Breakout palsu itu nyata. Harga bisa menembus, menggoda Anda masuk, lalu berbalik. Itu sebabnya stop wajib ada — bukan opsional, bukan nanti dipasang.</p></aside>
+<aside class="callout note"><div class="callout-label">CATATAN</div><p>Strategi ini lebih agresif daripada bounce. Tidak apa-apa kalau Anda memilih bounce dulu sampai nyaman membaca chart. Tidak ada keharusan untuk langsung mencoba semuanya.</p></aside>
+<p>Satu kebiasaan yang membantu: setelah breakout, jangan langsung mencari peluang berikutnya. Biarkan harga bergerak. Sering kali entry terbaik justru muncul saat ia kembali ke level yang baru saja ditembus — itulah retest, bab berikutnya.</p>
+    <div class="takeaways"><div class="label">Yang perlu diingat</div><ul><li>Breakout baru sah setelah penutupan lilin di luar zona.</li><li>Stop dikembalikan ke dalam zona yang ditembus.</li><li>Breakout palsu umum terjadi — stop bukan pilihan tambahan.</li></ul></div>
+  </section>
+<section class="chapter">
+    <div class="chapter-head">
+      <div class="num">Bab 09</div>
+      <h2>Cara Ketiga: Kembali Menguji (Retest)</h2>
+      <p class="deck">Tempat yang paling sering memberi entry rapi setelah breakout.</p>
+      <div class="time">7 menit baca · Level pemula</div>
+    </div>
+    <p>Setelah harga menembus resistance, ia sering kembali ke level lama. Ini bukan kebetulan. Saat harga naik, trader yang tidak sempat masuk menunggu harga turun dulu. Saat harga kembali, mereka membeli.</p>
+<p>Bersama trader lama yang sekarang menjadikan level itu support, munculah reaksi. Dua kelompok dengan alasan berbeda, di tempat yang sama.</p>
+<h3>Rangkaiannya</h3>
+<figure class="figure">
+      <img src="charts/08-retest.png" alt="Contoh chart support dan resistance" />
+      <figcaption><strong>Gambar 9.1 — Old resistance yang sudah tembus kembali disentuh, lalu berfungsi sebagai support.</strong><span>Data ilustrasi · TradingView Lightweight Charts</span></figcaption>
+    </figure>
+<ol class="steps"><li>Level ditembus dengan penutupan yang jelas.</li><li>Harga naik beberapa lilin.</li><li>Harga turun lagi ke level lama.</li><li>Muncul penolakan: sumbu bawah, lalu lilin hijau.</li><li>Entry di sini, stop di bawah level.</li></ol>
+<p>Retest terasa lebih tenang daripada mengejar breakout. Anda sudah tahu levelnya, sudah tahu arahnya, dan tinggal menunggu harga datang ke tempat yang Anda inginkan.</p>
+<aside class="callout warning"><div class="callout-label">JANGAN</div><p>Kalau harga kembali ke level lama lalu tembus ke bawah tanpa reaksi, itu bukan retest — itu kegagalan breakout. Jangan membeli karena level itu dulu pernah jadi resistance.</p></aside>
+<p>Di sini mulai terlihat bahwa support-resistance bukan sekadar garis. Ia adalah cerita tentang siapa yang menang pada setiap pertemuan harga dengan level itu.</p>
+    <div class="takeaways"><div class="label">Yang perlu diingat</div><ul><li>Retest = harga kembali ke level yang baru saja ditembus, lalu bereaksi.</li><li>Entry lebih rapi karena arah sudah jelas sebelum Anda masuk.</li><li>Tanpa reaksi, itu bukan retest melainkan kegagalan breakout.</li></ul></div>
+  </section>
+<section class="chapter">
+    <div class="chapter-head">
+      <div class="num">Bab 10</div>
+      <h2>Support yang Bergerak: Trendline</h2>
+      <p class="deck">Tidak semua lantai mendatar. Ada yang naik bersama tren.</p>
+      <div class="time">8 menit baca · Level pemula</div>
+    </div>
+    <p>Selama ini kita menggambar garis horizontal. Tapi dalam tren yang jelas, harga sering membuat <strong>higher low</strong> — titik terendah yang makin tinggi. Hubungkan titik-titik itu, dan Anda mendapat <strong>trendline</strong> yang berfungsi sebagai support yang bergerak.</p>
+<p>Di tren turun, kebalikannya: <strong>lower high</strong>, garis miring ke bawah yang menjadi resistance.</p>
+<h3>Syarat trendline yang valid</h3>
+<figure class="figure">
+      <img src="charts/09-trendline.png" alt="Contoh chart support dan resistance" />
+      <figcaption><strong>Gambar 10.1 — Higher low membentuk trendline yang menjadi support dinamis.</strong><span>Data ilustrasi · TradingView Lightweight Charts</span></figcaption>
+    </figure>
+<ul><li>Minimal dua titik untuk menggambar, tiga titik untuk mengonfirmasi.</li><li>Garis menyentuh sumbu, bukan memotong badan lilin.</li><li>Makin sering dihormati, makin berarti garis itu.</li><li>Kalau ditembus dengan penutupan yang jelas, tren bisa berubah.</li></ul>
+<p>Trendline berguna karena memberi entry lebih awal dalam tren. Alih-alih menunggu harga turun ke support horizontal yang jauh, Anda masuk dekat garis miring yang naik bersama harga.</p>
+<aside class="callout note"><div class="callout-label">BEDAKAN</div><p>Garis horizontal berasal dari harga lama. Garis miring berasal dari ritme tren. Keduanya adalah support — mana yang dipakai tergantung apakah harga sedang sideways atau sedang tren.</p></aside>
+<p>Jangan memaksa trendline agar cocok dengan chart. Kalau Anda harus menggeser titiknya beberapa kali supaya garisnya 'kena', kemungkinan besar garis itu tidak ada artinya.</p>
+    <div class="takeaways"><div class="label">Yang perlu diingat</div><ul><li>Higher low → trendline support; lower high → trendline resistance.</li><li>Dua titik menggambar, tiga titik mengonfirmasi.</li><li>Trendline yang dipaksakan tidak lebih berguna daripada garis acak.</li></ul></div>
+  </section>
+<section class="chapter">
+    <div class="chapter-head">
+      <div class="num">Bab 11</div>
+      <h2>Ketika Beberapa Alasan Bertemu</h2>
+      <p class="deck">Dua alasan di satu tempat lebih kuat daripada satu alasan di dua tempat.</p>
+      <div class="time">8 menit baca · Level pemula</div>
+    </div>
+    <p>Bayangkan harga mendekati 1.1000. Di angka itu ada tiga hal sekaligus: angka bulat yang banyak dipasang order, level resistance lama, dan garis Fibonacci 50%. Tiga alasan independen menunjuk ke tempat yang sama. Inilah yang disebut <strong>confluence</strong>.</p>
+<h3>Tiga sumber yang sering dipakai</h3>
+<ul><li><strong>Angka bulat / psychological level</strong> — 1.1000, 100.00, 2000. Orang menyukai angka rapi, sehingga order ikut menumpuk di sana.</li><li><strong>Moving average</strong> — misalnya MA200 di chart harian. Saat tren naik, MA sering menjadi support; saat tren turun, menjadi resistance.</li><li><strong>Fibonacci retracement</strong> — 38.2%, 50%, 61.8% dari sebuah ayunan harga. Bukan sihir, tapi cukup banyak trader melihatnya sampai order mereka terkumpul.</li></ul>
+<figure class="figure">
+      <img src="charts/10-confluence.png" alt="Contoh chart support dan resistance" />
+      <figcaption><strong>Gambar 11.1 — Angka bulat 1.1000, old high, dan fibo 50% bertemu di satu area.</strong><span>Data ilustrasi · TradingView Lightweight Charts</span></figcaption>
+    </figure>
+<p>Confluence bukan jaminan. Ia hanya menaikkan kemungkinan bahwa akan ada reaksi di area itu. Tetap tunggu lilin konfirmasi. Tetap pasang stop.</p>
+<aside class="callout warning"><div class="callout-label">JANGAN</div><p>Mengumpulkan terlalu banyak alasan sampai chart penuh garis. Dua atau tiga alasan yang jelas jauh lebih baik daripada sepuluh alasan yang dipaksakan.</p></aside>
+<p>Cara paling sederhana memakai confluence: gambar dulu level horizontal dari harga lama. Setelah itu, lihat apakah ada alasan lain yang kebetulan berada di area yang sama. Kalau ada, catat. Kalau tidak, level itu tetap bisa dipakai — cuma tidak lebih istimewa.</p>
+    <div class="takeaways"><div class="label">Yang perlu diingat</div><ul><li>Confluence = beberapa alasan independen yang bertemu di satu area.</li><li>Angka bulat, moving average, dan Fibonacci adalah sumber yang umum.</li><li>Tetap butuh konfirmasi dan stop, walaupun konfluensinya terlihat kuat.</li></ul></div>
+  </section>
+<section class="chapter">
+    <div class="chapter-head">
+      <div class="num">Bab 12</div>
+      <h2>Kesilapan Pemula dan Cara Berlatih</h2>
+      <p class="deck">Kebiasaan kecil yang diam-diam membuat level jadi tidak berguna.</p>
+      <div class="time">10 menit baca · Level pemula</div>
+    </div>
+    <p>Hampir semua trader pemula melalui fase yang sama: chart penuh garis. Beberapa horisontal, beberapa miring, warna-warni. Terlihat serius, tapi justru membuat keputusan makin lambat.</p>
+<figure class="figure">
+      <img src="charts/11-spaghetti.png" alt="Contoh chart support dan resistance" />
+      <figcaption><strong>Gambar 12.1 — Terlalu banyak garis: kalau semuanya level, tidak ada yang benar-benar level.</strong><span>Data ilustrasi · TradingView Lightweight Charts</span></figcaption>
+    </figure>
+<ul><li><strong>Terlalu banyak garis.</strong> Kalau semuanya level, tidak ada yang benar-benar level.</li><li><strong>Terlalu presisi.</strong> Menggambar di satu angka, lalu mengira tembus hanya karena wick lewat.</li><li><strong>Hanya melihat chart kecil.</strong> Level 5 menit tidak seberat level harian.</li><li><strong>Membeli support tanpa bukti.</strong> Menyentuh support bukan sinyal masuk.</li><li><strong>Stop di tengah zona.</strong> Harga sering menyedotnya dulu sebelum bereaksi.</li><li><strong>Mengejar breakout.</strong> Masuk setelah lilin sudah terlalu panjang.</li><li><strong>Tanpa target.</strong> Tidak tahu mau keluar di mana, akhirnya panik.</li><li><strong>Menggeser level.</strong> Mengubah level setelah harga bergerak supaya terlihat benar.</li></ul>
+<h3>Cara berlatih yang benar</h3>
+<ol class="steps"><li>Pilih satu instrumen dan satu timeframe. Jangan berpindah-pindah.</li><li>Tandai maksimal tiga level sebelum harga bergerak.</li><li>Ambil screenshot chart pada kondisi awal.</li><li>Catat di jurnal: level apa, rencana apa, dan kenapa.</li><li>Lihat hasilnya. Tulis apakah level bekerja atau tidak.</li><li>Ulangi sampai 50 kali sebelum menambah strategi baru.</li></ol>
+<p>Kunci kemajuan bukan menemukan rumus yang lebih rumit, melainkan konsistensi mencatat. Trader yang rapi catatannya biasanya lebih cepat berkembang daripada trader yang pintar tapi tidak menyimpan jejak.</p>
+<aside class="callout note"><div class="callout-label">HUBUNGKAN</div><p>Di LE JURNAL TRADING tersedia empat kategori screenshot: sebelum trade, konfirmasi entry, saat trade, dan hasil. Pakai semua empat untuk membangun kebiasaan di atas.</p></aside>
+    <div class="takeaways"><div class="label">Yang perlu diingat</div><ul><li>Tiga level yang jelas lebih berguna daripada dua belas level yang penuh.</li><li>Jangan menggeser level setelah harga bergerak.</li><li>Latihan yang terukur: satu instrumen, tiga level, 50 kali pengulangan.</li></ul></div>
+  </section>
+<section class="chapter">
+    <div class="chapter-head">
+      <div class="num">Bab 13</div>
+      <h2>Dari Buku ke Jurnal Trading</h2>
+      <p class="deck">Cara memakai e-book ini di dalam LE JURNAL TRADING.</p>
+      <div class="time">6 menit baca · Level pemula</div>
+    </div>
+    <p>Materi ini sengaja dipotong per bab supaya bisa dibaca satu bab per hari. Cara paling efektif memakainya bukan dibaca sekali habis, melainkan dipraktikkan sedikit demi sedikit.</p>
+<h3>Alur yang disarankan</h3>
+<ol class="steps"><li>Buka menu <strong>E-BOOK</strong> di sidebar aplikasi, atau halaman <strong>Edukasi</strong>.</li><li>Baca satu bab. Tandai satu ide yang bisa Anda pakai hari ini.</li><li>Buka chart Anda dan gambar satu level saja sesuai bab itu.</li><li>Ambil screenshot, lalu simpan lewat <strong>TradingView → Manual Journal</strong>.</li><li>Isi kolom <strong>Analysis</strong> dengan kalimat sederhana, misalnya: support 1.0810, entry setelah lilin hijau, stop 1.0790.</li><li>Tutup trade, isi hasilnya, lalu evaluasi apakah levelnya bekerja.</li></ol>
+<h3>Kenapa pencatatan penting</h3>
+<p>AI Coach di LE JURNAL TRADING hanya menganalisis catatan transaksi Anda sendiri. Ia tidak membaca materi edukasi, tidak melihat chart Anda, dan tidak memberi sinyal. Kalau catatan Anda kosong, tidak ada yang bisa dianalisis.</p>
+<p>Dengan demikian, support-resistance yang Anda tulis dengan rapi menjadi bahan bakar analisis itu. Level yang Anda gambar hari ini, keputusan yang Anda ambil, dan hasilnya — semuanya masuk ke jurnal, lalu bisa dievaluasi bersama.</p>
+<aside class="callout warning"><div class="callout-label">INGAT</div><p>Alert TradingView adalah sinyal, bukan transaksi. Level di chart juga bukan order broker. Yang membuka dan menutup posisi tetap Anda.</p></aside>
+<p>Versi PDF dari buku ini bisa diunduh dari halaman E-BOOK untuk dibaca offline atau dibagikan. Di dalamnya ada semua chart contoh dan daftar sumber yang dipakai.</p>
+    <div class="takeaways"><div class="label">Yang perlu diingat</div><ul><li>Satu bab per hari, satu level per chart — bukan sekali baca habis.</li><li>Catatan Anda adalah sumber data bagi AI Coach, bukan materi edukasi.</li><li>Sinyal dan level bukan transaksi; keputusan tetap di tangan Anda.</li></ul></div>
+  </section>
+    <section class="back">
+    <div class="kicker">Lampiran A</div>
+    <h2>Glosarium</h2>
+    
+    <div class="entry"><span class="term">Support</span><span class="meaning">Area di bawah harga tempat penurunan pernah berhenti karena pembeli masuk.</span></div>
+    <div class="entry"><span class="term">Resistance</span><span class="meaning">Area di atas harga tempat kenaikan pernah berhenti karena penjual masuk.</span></div>
+    <div class="entry"><span class="term">Zona</span><span class="meaning">Rentang harga yang mencakup beberapa reaksi, bukan satu angka presisi.</span></div>
+    <div class="entry"><span class="term">Swing high / swing low</span><span class="meaning">Titik tertinggi/terendah yang diapit lilin lain; bahan dasar menggambar level.</span></div>
+    <div class="entry"><span class="term">Wick / sumbu</span><span class="meaning">Bagian lilin di luar badan; menunjukkan harga yang disentuh lalu ditolak.</span></div>
+    <div class="entry"><span class="term">Test / uji</span><span class="meaning">Harga masuk ke zona lalu keluar lagi tanpa penutupan di luar zona.</span></div>
+    <div class="entry"><span class="term">Break / tembusan</span><span class="meaning">Lilin ditutup di luar zona, bukan sekadar menyentuhnya.</span></div>
+    <div class="entry"><span class="term">Rejection</span><span class="meaning">Harga masuk zona lalu ditutup kembali ke sisi semula — tanda level bertahan.</span></div>
+    <div class="entry"><span class="term">Role reversal / flip</span><span class="meaning">Support yang tembus jadi resistance, atau sebaliknya.</span></div>
+    <div class="entry"><span class="term">Bounce</span><span class="meaning">Entry mengikuti arah pantulan dari support atau resistance.</span></div>
+    <div class="entry"><span class="term">Breakout</span><span class="meaning">Entry setelah harga ditutup di luar zona level.</span></div>
+    <div class="entry"><span class="term">Retest</span><span class="meaning">Harga kembali ke level yang baru ditembus sebelum melanjutkan arah.</span></div>
+    <div class="entry"><span class="term">Trendline</span><span class="meaning">Garis miring yang menghubungkan higher low atau lower high.</span></div>
+    <div class="entry"><span class="term">Confluence</span><span class="meaning">Beberapa alasan berbeda yang menunjuk ke area harga yang sama.</span></div>
+    <div class="entry"><span class="term">Stop loss</span><span class="meaning">Harga di mana posisi ditutup otomatis kalau rencana terbukti salah.</span></div>
+    <div class="entry"><span class="term">Risk-to-reward</span><span class="meaning">Perbandingan antara jarak stop dengan jarak target.</span></div>
+  </section>
+  <section class="back">
+    <div class="kicker">Lampiran B</div>
+    <h2>Daftar Sumber</h2>
+    <p style="color:#6b7078;margin-bottom:6mm">Materi dalam buku ini dirangkum dari sumber-sumber berikut. Dunia trading tidak memiliki satu versi kebenaran; membaca beberapa sudut pandang membantu Anda memilih mana yang masuk akal untuk cara kerja Anda.</p>
+    
+    <div class="source"><a href="https://www.investopedia.com/trading/support-and-resistance-basics">Investopedia — Support and Resistance Basics</a><span class="url">https://www.investopedia.com/trading/support-and-resistance-basics</span><div class="note">Definisi, psikologi pasar, round numbers, moving average, jumlah sentuhan, volume, dan reversal.</div></div>
+    <div class="source"><a href="https://www.investopedia.com/terms/s/support.asp">Investopedia — What Is Support?</a><span class="url">https://www.investopedia.com/terms/s/support.asp</span><div class="note">Support sebagai area permintaan yang menghentikan penurunan.</div></div>
+    <div class="source"><a href="https://www.investopedia.com/terms/r/resistance.asp">Investopedia — What Is Resistance?</a><span class="url">https://www.investopedia.com/terms/r/resistance.asp</span><div class="note">Resistance sebagai zona tekanan jual.</div></div>
+    <div class="source"><a href="https://www.fidelity.com/learning-center/trading-investing/technical-analysis/support-and-resistance">Fidelity — Support and Resistance</a><span class="url">https://www.fidelity.com/learning-center/trading-investing/technical-analysis/support-and-resistance</span><div class="note">Penjelasan psikologi pembeli yang menyesal dan role reversal.</div></div>
+    <div class="source"><a href="https://www.ig.com/en/ig-academy/the-basics-of-technical-analysis/support-and-resistance">IG Academy — Support and Resistance</a><span class="url">https://www.ig.com/en/ig-academy/the-basics-of-technical-analysis/support-and-resistance</span><div class="note">Analogi glass floor / glass ceiling dan konsep zona.</div></div>
+    <div class="source"><a href="https://www.cmegroup.com/education/courses/technical-analysis/support-and-resistance">CME Group Education — Support and Resistance</a><span class="url">https://www.cmegroup.com/education/courses/technical-analysis/support-and-resistance</span><div class="note">Sumber level: previous highs/lows, moving averages, round numbers, dan trend lines.</div></div>
+    <div class="source"><a href="https://www.babypips.com/learn/forex/support-and-resistance">BabyPips School of Pipsology — Support &amp; Resistance Levels</a><span class="url">https://www.babypips.com/learn/forex/support-and-resistance</span><div class="note">Bounce, break, retest, psychological levels, dan cheat sheet pemula.</div></div>
+    <div class="source"><a href="https://www.babypips.com/forexpedia/support-resistance">BabyPips Forexpedia — Support and Resistance Definition</a><span class="url">https://www.babypips.com/forexpedia/support-resistance</span><div class="note">Level sebagai area umum, bukan harga presisi.</div></div>
+    <div class="source"><a href="https://www.babypips.com/learn/forex/combining-fibs-with-support-and-resistance">BabyPips — Combining Fibs with Support and Resistance</a><span class="url">https://www.babypips.com/learn/forex/combining-fibs-with-support-and-resistance</span><div class="note">Confluence Fibonacci dengan level lama, contoh rencana trade.</div></div>
+    <div class="source"><a href="https://cfi.trade/en/educational-articles/what-is-technical-analysis/understanding-support-and-resistance">CFI — Understanding Support and Resistance</a><span class="url">https://cfi.trade/en/educational-articles/what-is-technical-analysis/understanding-support-and-resistance</span><div class="note">Horizontal versus diagonal support/resistance dan zone logic.</div></div>
+    <div class="source"><a href="https://www.britannica.com/money/what-are-support-resistance">Britannica Money — Support and Resistance in Stock Prices</a><span class="url">https://www.britannica.com/money/what-are-support-resistance</span><div class="note">Self-fulfilling expectation dan price floors/ceilings.</div></div>
+    <div class="source"><a href="https://capital.com/en-au/learn/technical-analysis/support-and-resistance-zones">Capital.com — Support and Resistance Zones</a><span class="url">https://capital.com/en-au/learn/technical-analysis/support-and-resistance-zones</span><div class="note">Tiga sampai lima zone, multiple timeframes, dan stop di luar zona.</div></div>
+    <div class="source"><a href="https://github.com/tradingview/lightweight-charts">TradingView Lightweight Charts</a><span class="url">https://github.com/tradingview/lightweight-charts</span><div class="note">Library chart yang dipakai untuk semua gambar contoh dalam buku ini.</div></div>
+    <div class="source"><a href="https://www.youtube.com/playlist?list=PLjkJhj4gfHjSp_0--dkgnbRqV4km77LQs">YouTube — Babypips School of Pipsology Video Series</a><span class="url">https://www.youtube.com/playlist?list=PLjkJhj4gfHjSp_0--dkgnbRqV4km77LQs</span><div class="note">Video pembelajaran visual untuk Grade 1 Support and Resistance.</div></div>
+    <div class="source"><a href="https://www.amazon.com/Technical-Analysis-Financial-Markets-Comprehensive/dp/0137279991">John J. Murphy — Technical Analysis of the Financial Markets</a><span class="url">https://www.amazon.com/Technical-Analysis-Financial-Markets-Comprehensive/dp/0137279991</span><div class="note">Referensi klasik untuk konsep tren, garis, dan level dalam analisis teknikal.</div></div>
+    <div class="closing">Catatan: buku ini untuk tujuan edukasi, bukan nasihat investasi. Tidak ada strategi yang menjamin keuntungan. Selalu uji dengan akun demo sebelum memakai uang sungguhan.</div>
+  </section>
+  </div></body></html>

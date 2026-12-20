@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   LE JURNAL TRADING — premium dark trading workspace
+   Trade Smart. Track Everything. Improve Consistently.
+
+   Palette (also exported from src/components/ui.tsx and registered as
+   Tailwind tokens in tailwind.config.js so the semantic utility classes
+   used across the app resolve correctly under NativeWind):
+
+     background  #090B0A   app canvas
+     surface     #101310   cards / raised panels
+     border      #1E2420   thin hairlines
+     emerald     #10B981   primary accent / profit
+     loss        #EF4444   losing trades / danger
+     amber       #F59E0B   warnings / call to action
+     muted       #94A3B8   secondary text
+     foreground  #F0F5F1   primary text
+   ========================================================================== */

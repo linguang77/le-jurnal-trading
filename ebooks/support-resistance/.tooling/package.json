@@ -1,0 +1,11 @@
+{
+  "name": "ebook-support-resistance-tooling",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Build tooling for the E-BOOK Support & Resistance. Kept outside the pnpm workspace on purpose.",
+  "dependencies": {
+    "lightweight-charts": "4.2.3",
+    "pdf-lib": "^1.17.1",
+    "puppeteer-core": "23.11.1"
+  }
+}
